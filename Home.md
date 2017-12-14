@@ -2,7 +2,7 @@ Welcome to the openjdk-tests wiki!
 
 The openjdk-tests repository is the base of operations for testing at AdoptOpenJDK.  It is through this repository that we bring together a wide variety of test materials to run against the different builds and releases (from the AdoptOpenJDK/openjdk-build repository).
 
-We are committed to the overall **goal of making testing easier**.  Here are some specific goals that will help to achieve it, an interested party can easily:
+We are committed to the overall **goal of making testing easier**.  Here are some specific goals that will help to achieve that overall goal, we want an interested party or developer to be able to easily:
 
 * download tests and run them manually on their computer with minimal setup and friction 
 * run tests against any Java version or VM implementation being built at AdoptOpenJDK
