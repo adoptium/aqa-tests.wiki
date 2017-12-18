@@ -1,18 +1,19 @@
 There are a couple of steps to creating a useful test defect that we would like people to follow:
 
 1) Check whether a defect already exists in JBS(Java Bug System) and link to that defect, if it does.
-Steps:
-To check for duplicates:
-1. Open JBS by opening this URL is a web browser: http://bugs.openjdk.java.net
-2. Go to search by selecting Issued/Search for Issues
-3. Switch to advanced , search by selecting “Advanced” link
-4. Use this query: text ~ “test name”. This will show all bugs where a particular test is mentioned wither in summary, description or comments.
-Example: text ~ "runtime/NMT/NMTWithCDS.java” would give https://bugs.openjdk.java.net/browse/JDK-8055814?jql=text%20~%20%22runtime%2FNMT%2FNMTWithCDS.java%22
-5. Make sure to look through
-    5.1. All unresolved bugs in the view
-    5.2. All recently updated bugs
-    5.3. Make sure to review bug description and comments.
-6. Review bugs to see if the test failure symptoms look similar to the reported failure
+Steps to check for duplicate bugs:
+    1. Open JBS by opening this URL is a web browser: http://bugs.openjdk.java.net
+    2. Go to search by selecting Issued/Search for Issues
+    3. Switch to advanced , search by selecting “Advanced” link
+    4. Use this query: text ~ “test name”. This will show all bugs where a particular test is mentioned wither in summary, 
+       description or comments.
+       Example: text ~ "runtime/NMT/NMTWithCDS.java” would give https://bugs.openjdk.java.net/browse/JDK-8055814?
+       jql=text%20~%20%22runtime%2FNMT%2FNMTWithCDS.java%22
+    5. Make sure to look through
+        5.1. All unresolved bugs in the view
+        5.2. All recently updated bugs
+        5.3. Make sure to review bug description and comments.
+    6. Review bugs to see if the test failure symptoms look similar to the reported failure
 	6.1. Check exception messages, stack traces
 	6.2. Check test debug output.
 2) Using a bug template when filling out the details of the defect, to help others triage and fix the defect.  As some of the issues in this repo are for enhancements, we will not at this time provide this as the default template.  For now, when reporting a test failure, cut and paste this text into the issue and provide as much of the details as possible (in future, we can update the test reporting system to supply this information in this format as output of the test):
