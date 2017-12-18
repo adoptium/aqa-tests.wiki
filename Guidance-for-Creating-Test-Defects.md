@@ -10,9 +10,9 @@ Steps to check for duplicate bugs:
        Example: text ~ "runtime/NMT/NMTWithCDS.java” would give https://bugs.openjdk.java.net/browse/JDK-8055814?
        jql=text%20~%20%22runtime%2FNMT%2FNMTWithCDS.java%22
     5. Make sure to look through
-        5.1. All unresolved bugs in the view
-        5.2. All recently updated bugs
-        5.3. Make sure to review bug description and comments.
+        * 5.1. All unresolved bugs in the view
+*         5.2. All recently updated bugs
+*         5.3. Make sure to review bug description and comments.
     6. Review bugs to see if the test failure symptoms look similar to the reported failure
 	6.1. Check exception messages, stack traces
 	6.2. Check test debug output.
