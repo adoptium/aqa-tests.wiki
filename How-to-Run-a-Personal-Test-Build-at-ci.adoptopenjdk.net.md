@@ -1,0 +1,23 @@
+# How to run a personal test build in AdoptOpenJDK
+
+
+Using [AdopOpenjdk test_personal](https://ci.adoptopenjdk.net/view/work%20in%20progress/job/test_personal/) to test your new CS or rerun a test.
+
+* Click [Build with Parameters](https://ci.adoptopenjdk.net/view/work%20in%20progress/job/test_personal/build?delay=0sec) and set your own parameters:
+	* 	personalRepo : your personal repo
+	*  personalBranch : the branch with your own changeset
+	*  PLATFORM
+	*  JAVA_VERSION
+	*  JVM_VERSION
+	*  TESTPROJECT : by default is all. Can set openjdk_regression, systemtest performance, jck, thirdparty_containers
+	*  TARGET: by default is runtest, which means run all tests. Note this is related with TESTPROJECT. If TESTPROJECT is set as sepecific one, the target must set as the target of that sepecifc project. For example if TESTPROJECT=openjdk_regression, the target would be something like jdk_math_SE80_0
+	*  MACHINE_LABEL
+	*  SDK_RESOURCE
+	*  UPSTREAM_JOB_NAME
+	*  UPSTREAM_JOB_NUMBER
+	*  CUSTOMIZED_SDK_URL
+* rerun a test or a group of tests in openjdk_regression (take test javax/xml/ws/8172297/Main.java, group jdk\_other for example)
+	*  comment out or delete the line "javax/xml/ws/8172297/Main.java	119 generic-all" in ProblemList\_JVM\_VERSION.txt( currently    only ProblemList_openjdk8.txt is available, others are empty files)
+	*  Set TESTPROJECT=openjdk\_regression, and TARGET=jdk\_other\_SE80\_0
+		* If only want to run this sepcifc test, Update the line: $(Q)$(JTREG_TEST_DIR):jdk_other$(Q); \ to $(Q)$(JTREG_TEST_DIR)/javax/xml/ws/8172297/Main.java$(Q); \
+		* If only want to run a subset test, Update the line: $(Q)$(JTREG_TEST_DIR):jdk_other$(Q); \ to $(Q)$(JTREG_TEST_DIR)/javax/xml/ws/$(Q); \
