@@ -21,7 +21,9 @@
 * rerun a test or a group of tests in openjdk_regression (take test javax/xml/ws/8172297/Main.java, group jdk\_other for example)
 	*  comment out or delete the line that contains the previously excluded test, in this example, "javax/xml/ws/8172297/Main.java	119 generic-all" in ProblemList\_JVM\_VERSION.txt (currently only ProblemList_openjdk8.txt is available, others are empty files)
 	*  Set TESTPROJECT=openjdk\_regression, and TARGET=jdk\_other\_SE80\_0 - and this will run the group of tests defined in the jdk_other group
-		Note: The current granularity that we have set for the openjdk regression tests, is to the group level.  
+		
+
+* Note: The current granularity that we have set for the openjdk regression tests, is to the group level.  
         *  If you want a finer granularity, as in, if only want to run a specific test, you can temporarily change the [playlist.xml](https://github.com/AdoptOpenJDK/openjdk-tests/blob/master/openjdk_regression/playlist.xml) file and update the line: $(Q)$(JTREG_TEST_DIR):jdk_other$(Q); \ to $(Q)$(JTREG_TEST_DIR)/javax/xml/ws/8172297/Main.java$(Q); \
 	*  If only want to run a subset test, update the line: $(Q)$(JTREG_TEST_DIR):jdk_other$(Q); \ to $(Q)$(JTREG_TEST_DIR)/javax/xml/ws/$(Q); \
 
