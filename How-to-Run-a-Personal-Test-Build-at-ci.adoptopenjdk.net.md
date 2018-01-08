@@ -1,7 +1,7 @@
 # How to run a personal test build in AdoptOpenJDK
 
 
-Using [AdopOpenjdk test_personal](https://ci.adoptopenjdk.net/view/work%20in%20progress/job/test_personal/) to test your new CS or rerun a test.
+Using [AdoptOpenjdk test_personal](https://ci.adoptopenjdk.net/view/work%20in%20progress/job/test_personal/) to test your new CS or rerun a test.
 
 * Click [Build with Parameters](https://ci.adoptopenjdk.net/view/work%20in%20progress/job/test_personal/build?delay=0sec) and set your own parameters:
 	* 	personalRepo : your personal repo
