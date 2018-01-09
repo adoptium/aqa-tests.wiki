@@ -1,11 +1,13 @@
 To loosely mirror the compile jobs in Jenkins, we will use the following naming convention:
 
-version_impl_jobtype_arch_os
+**version_impl_jobtype_arch_os**
 
-So some examples, 
-openjdk8_hs_systemtest_ppc64_aix
-openjdk9_j9_openjdktest_x86-64_linux
-openjdk10_hs_openjdktest_x86-64_linux
+Examples: 
+* openjdk8_hs_systemtest_ppc64_aix
+* openjdk9_j9_openjdktest_x86-64_linux
+* openjdk10_hs_openjdktest_x86-64_linux
+
+Where each part of the name, can vary with the following values:
 
 version
 * openjdk8
