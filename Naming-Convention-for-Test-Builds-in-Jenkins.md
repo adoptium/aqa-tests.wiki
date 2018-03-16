@@ -17,6 +17,7 @@ version
 impl
 * hs (hotspot)
 * j9 (openj9)
+* sap (sap)
 
 jobtype
 * openjdktest
