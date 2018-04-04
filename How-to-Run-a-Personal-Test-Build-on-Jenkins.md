@@ -6,11 +6,11 @@
 * Click [Build with Parameters](https://ci.adoptopenjdk.net/view/work%20in%20progress/job/test_personal/build?delay=0sec) and set your own parameters: 
 	*  personalRepo : your personal repo (in other words, your fork of openjdk-tests)
 	*  personalBranch : the branch with your own changeset (the branch off of your fork)
-	*  JAVA_IMPL : different jvm implementation. (hotspot, openj9, sap)
-        *  SPEC : platform SPEC(Note openj9 JAVA_IMPL only support compressedref sdk for now, e.g. ***_cmprssptrs)
+	*  JAVA_IMPL : different jvm implementation(hotspot, openj9, sap)
+	*  SPEC : platform SPEC(Note openj9 JAVA_IMPL only support compressedref sdk for now, e.g. ***_cmprssptrs)
 	*  JAVA_VERSION
 	*  TESTPROJECT : openjdk_regression, systemtest, performance, jck, thirdparty_containers, functional. Any sub test directory you wish to compile
-	*  TARGET: by default is jdk_math. Note this is related with TESTPROJECT. If TESTPROJECT is set as a specific one, the target must be set as the target or sub-target of that specific project. For example if TESTPROJECT=openjdk_regression, the target would be something like jdk_math
+	*  TARGET: Note this is related with TESTPROJECT. If TESTPROJECT is set as a specific one, the target must be set as the target or sub-target of that specific project. For example if TESTPROJECT=openjdk_regression, the target would be something like jdk_math
 	*  SDK_RESOURCE: relates to which build you wish to test (will need to provide additional info based on your choice)
 	*  UPSTREAM_JOB_NAME
 	*  UPSTREAM_JOB_NUMBER
