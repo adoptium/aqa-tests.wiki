@@ -4,22 +4,27 @@
 ## Using [AdoptOpenjdk test_personal](https://ci.adoptopenjdk.net/view/work%20in%20progress/job/test_personal/) to test your new CS or rerun a test.
 
 * Click [Build with Parameters](https://ci.adoptopenjdk.net/view/work%20in%20progress/job/test_personal/build?delay=0sec) and set your own parameters: 
-	*  personalRepo : your personal repo (in other words, your fork of openjdk-tests)
-	*  personalBranch : the branch with your own changeset (the branch off of your fork)
-	*  JAVA_IMPL : different jvm implementation(hotspot, openj9, sap)
-	*  SPEC : platform SPEC(Note openj9 JAVA_IMPL only support compressedref sdk for now, e.g. ***_cmprssptrs)
-	*  JAVA_VERSION
-	*  TESTPROJECT : openjdk_regression, systemtest, performance, jck, thirdparty_containers, functional. Any sub test directory you wish to compile
-	*  TARGET: Note this is related with TESTPROJECT. If TESTPROJECT is set as a specific one, the target must be set as the target or sub-target of that specific project. For example if TESTPROJECT=openjdk_regression, the target would be something like jdk_math
-	*  SDK_RESOURCE: relates to which build you wish to test (will need to provide additional info based on your choice)
-	*  UPSTREAM_JOB_NAME
-	*  UPSTREAM_JOB_NUMBER
-	*  CUSTOMIZED_SDK_URL
+	*  ADOPTOPENJDK_REPO : optional: your fork of openjdk-tests
+	*  ADOPTOPENJDK_BRANCH : optional, your branch off of your fork of openjdk-tests
+        *  SPEC : required, platform SPEC (Note: openj9 JAVA_IMPL only supports compressedref sdk for now, e.g. ***_cmprssptrs)
+	*  JAVA_VERSION : (choices SE80, SE90, SE100)
+        *  JAVA_IMPL : different JVM implementations (hotspot, openj9, sap)
+	*  TESTPROJECT : optional, reduces the amount of directories that will be compiled.  Equivalent of BUILD_LIST (openjdk_regression, systemtest, performance, jck, thirdparty_containers, functional).  Any sub test directory you wish to compile
+	*  TARGET : Note this is related with TESTPROJECT. If TESTPROJECT is set as a specific one, the target must be set as the target or sub-target of that specific project. For example, if TESTPROJECT=openjdk_regression, the target could be something like jdk_math.  Refer to testCaseName in the playlist.xml files for target names.
+        *  CUSTOM_TARGET : if TARGET=jdk_custom, you can set this to be the openjdk_regression test class name
+	*  SDK_RESOURCE : relates to which build you wish to test (nightly, releases, customized)
+	*  CUSTOMIZED_SDK_URL : this is needed when SDK_RESOURCE=customized
+        *  EXTRA_OPTIONS : set this to append additional JVM options to the test run
+        *  JVM_OPTIONS : set this to replace the JVM options of the test run
+        *  ITERATIONS : number of times to repeat the execution of the test run
+        *  NODE_LABEL : fill this to run a test if left blank, any machine matching the SPEC will be selected
+        *  OPENJ9_REPO : optional, your fork of the eclipse/openj9 repo
+        *  OPENJ9_BRANCH : optional, your branch off your fork of eclipse/openj9 repo
 
 ## Common scenario: Re-include and Rerun an openjdk regression test that was failing
 * rerun a test or a group of tests in openjdk_regression (take test javax/xml/ws/8172297/Main.java, group jdk\_other for example)
 	*  comment out or delete the line that contains the previously excluded test, in this example, "javax/xml/ws/8172297/Main.java	119 generic-all" in ProblemList\_JVM\_VERSION.txt (currently only ProblemList_openjdk8.txt is available, others are empty files)
-	*  Set TESTPROJECT=openjdk\_regression, and TARGET=jdk\_other\_0 - and this will run the group of tests defined in the jdk_other group
+	*  Set TESTPROJECT=openjdk\_regression, and TARGET=jdk\_other\_0 - and this will run the group of tests defined in the jdk_other group, alternatively, TARGET=jdk\_custom and CUSTOM_TARGET=javax/xml/ws/8172297/Main.java to rerun that particular test class
 		
-*   The current granularity that we have set for the openjdk regression tests, is to the group level.  If you want a finer granularity, as in, if only want to run a specific test, you can temporarily change the [playlist.xml](https://github.com/AdoptOpenJDK/openjdk-tests/blob/master/openjdk_regression/playlist.xml) file in your branch by updating the line: $(Q)$(JTREG_TEST_DIR):jdk_other$(Q); \ to $(Q)$(JTREG_TEST_DIR)/javax/xml/ws/8172297/Main.java$(Q); \
-*   If you want to run a directory of tests (a subset of those contained within the test group jdk_other), update the line: $(Q)$(JTREG_TEST_DIR):jdk_other$(Q); \ to $(Q)$(JTREG_TEST_DIR)/javax/xml/ws/$(Q); \
+*   The current granularity that we have set for the openjdk regression tests, is to the group level.  If you want a finer granularity, as in, if only want to run a specific test, you can set TARGET==jdk\_custom and CUSTOM_TARGET=javax/xml/ws/8172297/Main.java to rerun that particular test class
+*   If you want to run a directory of tests, TARGET==jdk\_custom and CUSTOM_TARGET=javax/xml/ws to run the tests within that directory
