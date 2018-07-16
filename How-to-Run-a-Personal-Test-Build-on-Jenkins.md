@@ -6,20 +6,20 @@
 * Click [Build with Parameters](https://ci.adoptopenjdk.net/view/work%20in%20progress/job/test_personal/build?delay=0sec) and set your own parameters: 
 	*  ADOPTOPENJDK_REPO : optional: your fork of openjdk-tests
 	*  ADOPTOPENJDK_BRANCH : optional, your branch off of your fork of openjdk-tests
-        *  SPEC : required, platform SPEC (Note: openj9 JAVA_IMPL only supports compressedref sdk for now, e.g. ***_cmprssptrs)
+	*  SPEC : required, platform SPEC (Note: openj9 JAVA_IMPL only supports compressedref sdk for now, e.g. ***_cmprssptrs)
 	*  JAVA_VERSION : (required, SEXXX that matches your SDK. e.g., SE80, SE90, SE100, SE110)
-        *  JAVA_IMPL : different JVM implementations (hotspot, openj9, sap, ibm)
+	*  JAVA_IMPL : different JVM implementations (hotspot, openj9, sap, ibm)
 	*  BUILD_LIST : optional, reduces the amount of directories that will be compiled.  e.g., openjdk_regression, systemtest, performance, jck, thirdparty_containers, functional.  Any sub test directory you wish to compile
 	*  TARGET : Note this is related with TESTPROJECT. If TESTPROJECT is set as a specific one, the target must be set as the target or sub-target of that specific project. For example, if TESTPROJECT=openjdk_regression, the target could be something like jdk_math.  Refer to testCaseName in the playlist.xml files for target names.
-        *  CUSTOM_TARGET : if TARGET=jdk_custom, you can set this to be the openjdk_regression test class name
+	*  CUSTOM_TARGET : if TARGET=jdk_custom, you can set this to be the openjdk_regression test class name
 	*  SDK_RESOURCE : relates to which build you wish to test (nightly, releases, customized)
 	*  CUSTOMIZED_SDK_URL : this is needed when SDK_RESOURCE=customized
-        *  EXTRA_OPTIONS : set this to append additional JVM options to the test run
-        *  JVM_OPTIONS : set this to replace the JVM options of the test run
-        *  ITERATIONS : number of times to repeat the execution of the test run
-        *  NODE_LABEL : fill this to run a test if left blank, any machine matching the SPEC will be selected
-        *  OPENJ9_REPO : optional, your fork of the eclipse/openj9 repo
-        *  OPENJ9_BRANCH : optional, your branch off your fork of eclipse/openj9 repo
+	*  EXTRA_OPTIONS : set this to append additional JVM options to the test run
+	*  JVM_OPTIONS : set this to replace the JVM options of the test run
+	*  ITERATIONS : number of times to repeat the execution of the test run
+	*  NODE_LABEL : fill this to run a test if left blank, any machine matching the SPEC will be selected
+	*  OPENJ9_REPO : optional, your fork of the eclipse/openj9 repo
+	*  OPENJ9_BRANCH : optional, your branch off your fork of eclipse/openj9 repo
 
 ## Common scenario: Re-include and Rerun an openjdk regression test that was failing
 * rerun a test or a group of tests in openjdk_regression (take test javax/xml/ws/8172297/Main.java, group jdk\_other for example)
