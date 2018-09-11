@@ -6,13 +6,14 @@ Examples:
 * openjdk8_hs_systemtest_ppc64_aix
 * openjdk9_j9_openjdktest_x86-64_linux
 * openjdk10_hs_openjdktest_x86-64_linux
+* openjdk8_hs_externaltest_extended_x86-64_linux
 
 Where each part of the name, can vary with the following values:
 
 version
 * openjdk8
-* openjdk9
 * openjdk10
+* openjdk11
 
 impl
 * hs (hotspot)
@@ -22,7 +23,8 @@ impl
 jobtype
 * openjdktest
 * systemtest
-* externaltest
+* externaltest 
+* externaltest_extended
 * perftest
 * jcktest
 
@@ -32,7 +34,7 @@ arch
 * ppc64le
 * ppc64
 * aarch64
-* armvv71
+* aarch32
 
 os
 * linux
