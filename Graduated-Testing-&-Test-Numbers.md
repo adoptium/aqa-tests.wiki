@@ -8,12 +8,12 @@ sanity = nightly <br/>
 sanity + extended = per release
 
 
-| Test group   | # of sanity targets     | # of sanity tests  | # of extended targets   | # of extended tests | Notes  |
-|----------------|----------------|-----------|------------------------------|----------------|----------|
-|openjdk| 7 | ~3000 | 18 | |extended: 3 targets disabled (awt, swing, sound), 3 targets are hotspot specific (hotspot_all, hotspot_all_SE100,  hotspot_jre)| 
-|system| 89 |  | 27| |total: 4936 (bare number) / 25,040 (with variants) / 31,727,361 (variants with repetitions) | 
-|external|8| ~40,000 | 3 |  | only run in xLinux Docker containers  | 
-|perf| 2 |  | 1 | | full benchmark suites currently disabled | 
-|functional|168| ~20,000| 295 | |not enabled in automated runs at AdoptOpenJDK, used only in Grinders for now (running nightly at openj9)| 
+| Test group   | # of sanity targets     | # of sanity tests  | # of extended targets   | # of extended tests | Platforms | Notes  |
+|----------------|----------------|-----------|------------------------------|----------------|----------|----|
+|openjdk| 7 | ~3000 | 18 | | all |extended: 3 targets disabled (awt, swing, sound), 3 targets are hotspot specific (hotspot_all, hotspot_all_SE100,  hotspot_jre)| 
+|system| 89 |  | 27| | all |total: 4936 (bare number) / 25,040 (with variants) / 31,727,361 (variants with repetitions) | 
+|external|8| ~40,000 | 3 |  |xLinux_docker | sanity targets are functional suites from applications, extended are microprofile tcks (which are actually being run nightly) | 
+|perf| 2 |  | 1 | | xLinux |full benchmark suites currently disabled | 
+|functional|168| ~20,000| 295 | | all |not enabled in automated runs at AdoptOpenJDK, used only in Grinders for now (running nightly at openj9)| 
 
 This wiki will not include the compliance tests in the listing. 
