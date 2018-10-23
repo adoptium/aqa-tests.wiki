@@ -1,3 +1,4 @@
+## Graduated Testing
 Our goal is to employ graduated testing to optimize our use of the machine resources at our disposal.  This is accomplished by tagging the tests by level, and choosing to run the 'sanity' level nightly, and the 'sanity' + 'extended' level against the release builds.  Each test target may contain many tests, sometimes 1000's.  
 
 Some targets are rerun with variations of command-line options, in those cases, the number of tests are recounted, as the new input creates a unique test (a different code path is tested).  In the case of system/load tests, some tests are run repeatedly (in some cases 100's to 10,000's of times).
@@ -7,13 +8,35 @@ The numbers vary slightly depending on the jdk version and platforms, but for th
 **sanity = nightly** (Triggered by nightly pipelines) <br/>  
 **sanity + extended = per release** (Triggered manually at present, eventually to be triggered by release pipelines when we have sufficient machine resources) 
 
-
+## Test Numbers 
 | Test group   | # of sanity targets     | # of sanity tests  | # of extended targets   | # of extended tests | Platforms | Notes  |
 |----------------|----------------|-----------|------------------------------|----------------|----------|----|
-|openjdk| 7 | ~3000 | 18 | | all |extended: 3 targets disabled (awt, swing, sound), 3 targets are hotspot specific (hotspot_all, hotspot_all_SE100,  hotspot_jre)| 
+|openjdk| 7 | ~3000 | 18 | | all | jdk_custom and langtools_custom targets allow for running individual test classes | 
 |system| 89 | 4454 (bare number) | 27| 482 (bare number) | all |total: 4936 (bare number) / 25,040 (with variants) / 31,727,361 (variants with repetitions), extended: 11 targets all jdk impls, 16 are openj9 specific | 
 |external|8| ~40,000 | 3 |  |xLinux_docker | sanity targets are functional suites from applications, extended are microprofile tcks (which are actually being run nightly) | 
 |perf| 2 |  | 1 | | xLinux |full benchmark suites currently disabled | 
 |functional|168| ~20,000| 295 | | all |not enabled in automated runs at AdoptOpenJDK, used only in Grinders for now (running nightly at openj9)| 
 
-This wiki will not include the compliance tests in the listing. 
+This wiki does not include the compliance test numbers in the listing (typically 70,000-90,000 tests per release, varies by jdk version). 
+
+## Details on Test Sub-groups
+### openjdk test group
+For the most up-to-date view of these subgroups, please refer to the [playlist](https://github.com/AdoptOpenJDK/openjdk-tests/blob/master/openjdk_regression/playlist.xml).  The openjdk group is divided into sub-targets, aligned with the jtreg test targets with which many people are already familiar.  
+
+| openjdk sanity targets  | openjdk extended targets  | Notes |
+|----------------|----------------|-----------| 
+|jdk_math, jdk_math_jre, jdk_lang, jdk_io, jdk_net, jdk_nio, jdk_util, jdk_rmi | jdk_custom, langtools_custom, hotspot_all, hotspot_all_SE100, hotspot_jre, jdk_beans, jdk_other, jdk_security1, jdk_security2, jdk_security3, jdk_text, jdk_time, jdk_management, jdk_jmx, jdk_tools, jdk_jdi, jdk_jfr, jdk_awt (disabled), jdk_swing (disabled), jdk_sound (disabled) | extended: 3 targets disabled (awt, swing, sound), 3 targets are hotspot specific, not used for openj9 testing (hotspot_all, hotspot_all_SE100,  hotspot_jre)| 
+
+
+### system test group
+| system sanity targets | system extended targets | Notes |
+|----------------|----------------|-----------| 
+|ClassLoadingTest -- runs 3 tests (*3000 times) <br/>MauveSingleThreadLoadTest  -- 4619 tests (* 500 times)  <br/>MauveSingleInvocationLoadTest -- 4619 tests<br/>MauveMultiThreadLoadTest -- 4619  tests (* 1000 times) with at least 3 threads <br/>NioLoadTest - 11 tests (* 10 times), using at least 2 threads  <br/>LambdaLoadTest - 14 tests (* 200 times), threads = 2 <br/>DaaLoadTest_daa1 - 19 tests (100 times)<br/>DaaLoadTest_daa2 - 28  tests(150 times) <br/>DaaLoadTest_daa3 - 1 test (300 times) <br/>TestJlmLocal - 1<br/>TestJlmRemoteClassAuth - As a server workload : run minimix load run (31 + 4 + 39 + 1) = 75 tests * 300000 times <br/>TestJlmRemoteClassNoAuth - As a server workload : run minimix load run (31 + 4 + 39 + 1) = 75 tests * 300000 times <br/>TestJlmRemoteMemoryAuth - As a server workload : run minimix load run (31 + 4 + 39 + 1) = 75 tests * 300000 times <br/>TestJlmRemoteMemoryNoAuth - As a server workload : run minimix load run (31 + 4 + 39 + 1) = 75 tests * 300000 times <br/>TestJlmRemoteNotifierProxyAuth - As a server workload : run minimix load run (31 + 4 + 39 + 1) = 75 tests * 300000 times <br/>TestJlmRemoteThreadNoAuthTest - As a server workload : run minimix load run (31 + 4 + 39 + 1) = 75 tests * 300000 times <br/>TestJlmRemoteThreadAuth- As a server workload : run minimix load run (31 + 4 + 39 + 1) = 75 tests * 300000 times <br/>TestIBMJlmLocal - 1<br/>TestIBMJlmRemoteClassAuth - As a server workload : run minimix load run (31 + 4 + 39 + 1) = 75 tests * 300000 times <br/>TestIBMJlmRemoteClassNoAuth - As a server workload : run minimix load run (31 + 4 + 39 + 1) = 75 tests * 300000 times   <br/>TestIBMJlmRemoteMemoryAuth - As a server workload : run minimix load run (31 + 4 + 39 + 1) = 75 tests * 300000 times <br/>TestIBMJlmRemoteMemoryNoAuth - As a server workload : run minimix load run (31 + 4 + 39 + 1) = 75 tests * 300000 times <br/>TestIBMJlmRemoteNotifierProxyAuth - As a server workload : run minimix load run (31 + 4 + 39 + 1) = 75 tests * 300000 times <br/>TestIBMJlmRemoteThreadNoAuth- As a server workload : run minimix load run (31 + 4 + 39 + 1) = 75 tests * 300000 times <br/>TestIBMJlmRemoteThreadAuth- As a server workload : run minimix load run (31 + 4 + 39 + 1) = 75 tests * 300000 times <br/>Modularity tests - 38| | |
+
+### external test group
+| external sanity targets | external extended targets | Notes |
+|----------------|----------------|-----------| 
+
+### perf test group
+| perf sanity targets | perf extended targets | Notes |
+|----------------|----------------|-----------| 
