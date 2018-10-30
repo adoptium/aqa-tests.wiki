@@ -1,7 +1,7 @@
 # How to run a personal test build in AdoptOpenJDK
 
 
-## Using [AdoptOpenjdk test_personal](https://ci.adoptopenjdk.net/view/work%20in%20progress/job/test_personal/) to test your new CS or rerun a test.
+## Using [AdoptOpenJDK Grinder job](https://ci.adoptopenjdk.net/view/Test_grinder/job/Grinder/) to test your new CS or rerun a test.  These instructions also apply to Grinder jobs at the openj9 Jenkins server (and internal servers).
 
 * Click [Build with Parameters](https://ci.adoptopenjdk.net/view/work%20in%20progress/job/test_personal/build?delay=0sec) and set your own parameters: 
 	*  ADOPTOPENJDK_REPO : optional: your fork of openjdk-tests
