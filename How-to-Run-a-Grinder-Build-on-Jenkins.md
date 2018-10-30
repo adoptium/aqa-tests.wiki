@@ -1,4 +1,4 @@
-# How to run a personal test build in AdoptOpenJDK
+# How to run a Grinder test job at AdoptOpenJDK
 
 
 ## Using [AdoptOpenJDK Grinder job](https://ci.adoptopenjdk.net/view/Test_grinder/job/Grinder/) to test your new CS or rerun a test.  These instructions also apply to Grinder jobs at the openj9 Jenkins server (and internal servers).
@@ -7,7 +7,7 @@
 	*  ADOPTOPENJDK_REPO : optional: your fork of openjdk-tests
 	*  ADOPTOPENJDK_BRANCH : optional, your branch off of your fork of openjdk-tests
 	*  SPEC : required, platform SPEC (Note: openj9 JAVA_IMPL only supports compressedref sdk for now, e.g. ***_cmprssptrs)
-	*  JAVA_VERSION : (required, SEXXX that matches your SDK. e.g., SE80, SE90, SE100, SE110)
+	*  JAVA_VERSION : (required, SExxx that matches your SDK. e.g., SE80, SE90, SE100, SE110)
 	*  JDK_IMPL : different JVM implementations (hotspot, openj9, sap, ibm)
 	*  BUILD_LIST : optional, reduces the amount of directories that will be compiled.  e.g., openjdk_regression, systemtest, performance, jck, thirdparty_containers, functional.  Any sub test directory you wish to compile
 	*  TARGET : Note this is related with TESTPROJECT. If TESTPROJECT is set as a specific one, the target must be set as the target or sub-target of that specific project. For example, if TESTPROJECT=openjdk_regression, the target could be something like jdk_math.  Refer to testCaseName in the playlist.xml files for target names.
