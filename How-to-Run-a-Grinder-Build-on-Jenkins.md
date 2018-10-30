@@ -3,7 +3,7 @@
 
 ## Using [AdoptOpenJDK Grinder job](https://ci.adoptopenjdk.net/view/Test_grinder/job/Grinder/) to test your new CS or rerun a test.  These instructions also apply to Grinder jobs at the openj9 Jenkins server (and internal servers).
 
-* Click [Build with Parameters](https://ci.adoptopenjdk.net/view/work%20in%20progress/job/test_personal/build?delay=0sec) and set your own parameters: 
+* Click [Build with Parameters](https://ci.adoptopenjdk.net/view/Test_grinder/job/Grinder/build?delay=0sec) and set your own parameters: 
 	*  ADOPTOPENJDK_REPO : optional: your fork of openjdk-tests
 	*  ADOPTOPENJDK_BRANCH : optional, your branch off of your fork of openjdk-tests
 	*  SPEC : required, platform SPEC (Note: openj9 JAVA_IMPL only supports compressedref sdk for now, e.g. ***_cmprssptrs)
