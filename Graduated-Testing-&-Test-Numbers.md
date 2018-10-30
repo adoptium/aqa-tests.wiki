@@ -36,6 +36,7 @@ For the most up-to-date view of these subgroups, please refer to the [playlist](
 ### external test group
 | external sanity targets | external extended targets | Notes |
 |----------------|----------------|-----------| 
+|jenkins_test<br/>wildfly_test<br/>lucene_solr_nightly_smoketest<br/>kafka_test<br/>elasticsearch_test<br/>scala_test<br/>tomcat_test<br/>derby_test_junit_all  | thorntail_microprofile_tck<br/>openliberty_microprofile_tck<br/>payara_microprofile_tck: 683 testcases (Matrics TCK : 150, Config TCK : 125, Fault tolerance TCK : 186, OpenAPI TCK : 222)<br/>  |  | 
 
 ### perf test group
 | perf sanity targets | perf extended targets | Notes |
