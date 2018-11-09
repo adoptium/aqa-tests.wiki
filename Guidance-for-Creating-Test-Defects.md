@@ -1,4 +1,4 @@
-There are a couple of steps to creating a useful test defect that we would like people to follow:
+If this is an openjdk test failure, there are a couple of steps to creating a useful test defect that we would like people to follow:
 
 1) Check whether a defect already exists in JBS(Java Bug System) and link to that defect, if it does.
 Steps to check for duplicate bugs:
