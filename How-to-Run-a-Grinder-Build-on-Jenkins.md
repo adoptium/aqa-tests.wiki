@@ -21,6 +21,7 @@
 	*  OPENJ9_REPO : optional, your fork of the eclipse/openj9 repo
 	*  OPENJ9_BRANCH : optional, your branch off your fork of eclipse/openj9 repo
 	*  TEST_FLAG: optional. Only set to JITAAS for testing JITAAS SDK
+	*  ARCHIVE_TEST_RESULTS: optional. If checked, the test outputs will be archived regardless of the test result
 
 ## Common scenario: Re-include and Rerun an openjdk regression test that was failing
 * rerun a test or a group of tests in openjdk_regression (take test javax/xml/ws/8172297/Main.java, group jdk\_other for example)
