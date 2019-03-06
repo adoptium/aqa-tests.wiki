@@ -6,7 +6,9 @@ Some targets are rerun with variations of command-line options, in those cases, 
 The numbers vary slightly depending on the jdk version and platforms, but for the purpose of this wiki, we will document the average/common numbers and add notes for exceptional differences.
 
 **sanity = nightly** (Triggered by nightly pipelines) <br/>  
+
 **extended = weekly** (Triggered via Jenkins schedule/cron to utilize machine farm during quiet periods on the weekend) <br/>
+
 **sanity + extended = per release** (sanity triggered automatically, extended triggered manually at present, eventually to be triggered by release pipelines when we have sufficient machine resources) <br/>  
 
 ## Test Numbers 
