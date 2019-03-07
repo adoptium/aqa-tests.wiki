@@ -28,7 +28,7 @@ For the most up-to-date view of these subgroups, please refer to the [playlist](
 
 | openjdk sanity targets  | openjdk extended targets  | Notes |
 |----------------|----------------|-----------| 
-|jdk_math, jdk_math_jre, jdk_lang, jdk_io, jdk_net, jdk_nio, jdk_util, jdk_rmi | jdk_custom, langtools_custom, hotspot_all, hotspot_all_SE100, hotspot_jre, jdk_beans, jdk_other, jdk_security1, jdk_security2, jdk_security3, jdk_text, jdk_time, jdk_management, jdk_jmx, jdk_tools, jdk_jdi, jdk_jfr, jdk_awt (disabled), jdk_swing (disabled), jdk_sound (disabled) | extended: 3 targets disabled (awt, swing, sound), 3 targets are hotspot specific, not used for openj9 testing (hotspot_all, hotspot_all_SE100,  hotspot_jre)| 
+|jdk_math, jdk_math_jre, jdk_lang, jdk_io, jdk_net, jdk_nio, jdk_util, jdk_rmi, jdk_security1 | jdk_custom, langtools_custom, hotspot_all, hotspot_all_SE100, hotspot_jre, jdk_beans, jdk_other, jdk_security2, jdk_security3, jdk_security4, jdk_text, jdk_time, jdk_management, jdk_jmx, jdk_tools, jdk_jdi, jdk_jfr, jdk_awt (only enabled on linux platforms), jdk_swing (only enabled on linux platforms), jdk_sound (disabled) | extended: 2 targets only enabled on linux platforms (awt, swing), 1 target disabled (sound), 3 targets are hotspot specific, not used for openj9 testing (hotspot_all, hotspot_all_SE100,  hotspot_jre)| 
 
 
 ### system test group
