@@ -1,16 +1,16 @@
 ## AdoptOpenJDK Test Triage Rotas
 
 ### OpenJ9 Rotas:
-- [OpenJDK8](https://github.com/AdoptOpenJDK/openjdk-tests/tree/master/doc/triage/openj9_test_triage_rotas.md#8)
-- [OpenJDK11](https://github.com/AdoptOpenJDK/openjdk-tests/tree/master/doc/triage/openj9_test_triage_rotas.md#11)
-- [OpenJDK12](https://github.com/AdoptOpenJDK/openjdk-tests/tree/master/doc/triage/openj9_test_triage_rotas.md#12)
-- [OpenJDK Head](https://github.com/AdoptOpenJDK/openjdk-tests/tree/master/doc/triage/openj9_test_triage_rotas.md#head)
+- [OpenJDK8](https://github.com/AdoptOpenJDK/openjdk-tests/wiki/AdoptOpenJDK-Test-Triage-Rotas-for-OpenJDK-with-OpenJ9#8)
+- [OpenJDK11](https://github.com/AdoptOpenJDK/openjdk-tests/wiki/AdoptOpenJDK-Test-Triage-Rotas-for-OpenJDK-with-OpenJ9#11)
+- [OpenJDK12](https://github.com/AdoptOpenJDK/openjdk-tests/wiki/AdoptOpenJDK-Test-Triage-Rotas-for-OpenJDK-with-OpenJ9#12)
+- [OpenJDK Head](https://github.com/AdoptOpenJDK/openjdk-tests/wiki/AdoptOpenJDK-Test-Triage-Rotas-for-OpenJDK-with-OpenJ9#head)
 
 ### Hotspot Rotas:
-- [OpenJDK8](https://github.com/AdoptOpenJDK/openjdk-tests/tree/master/doc/triage/hotspot_test_triage_rotas.md#8)
-- [OpenJDK11](https://github.com/AdoptOpenJDK/openjdk-tests/tree/master/doc/triage/hotspot_test_triage_rotas.md#11)
-- [OpenJDK12](https://github.com/AdoptOpenJDK/openjdk-tests/tree/master/doc/triage/hotspot_test_triage_rotas.md#12)
-- [OpenJDK13](https://github.com/AdoptOpenJDK/openjdk-tests/tree/master/doc/triage/hotspot_test_triage_rotas.md#head)
+- [OpenJDK8](https://github.com/AdoptOpenJDK/openjdk-tests/wiki/AdoptOpenJDK-Test-Triage-Rotas-for-OpenJDK-with-Hotspot#8)
+- [OpenJDK11](https://github.com/AdoptOpenJDK/openjdk-tests/wiki/AdoptOpenJDK-Test-Triage-Rotas-for-OpenJDK-with-Hotspot#11)
+- [OpenJDK12](https://github.com/AdoptOpenJDK/openjdk-tests/wiki/AdoptOpenJDK-Test-Triage-Rotas-for-OpenJDK-with-Hotspot#12)
+- [OpenJDK13](https://github.com/AdoptOpenJDK/openjdk-tests/wiki/AdoptOpenJDK-Test-Triage-Rotas-for-OpenJDK-with-Hotspot#head)
 
 ### Details:
 
