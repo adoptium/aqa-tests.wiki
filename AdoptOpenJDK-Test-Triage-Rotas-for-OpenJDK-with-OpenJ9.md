@@ -35,15 +35,3 @@
 |*External.extended* |           |         |           |          |        |
 |*Performance*       |           |         |           |          |        |
 |*Functional*        |           |         |           |          |        |
-
-### <a name="head"></a>OpenJDK Head (OpenJ9) - Test Triage Rota
-
-|                    |   Monday  | Tuesday | Wednesday | Thursday | Friday |
-|--------------------|-----------|---------|-----------|----------|--------|
-|*OpenJDK.sanity*    |Adam Farley|         |           |          |        |
-|*OpenJDK.extended*  |           |         |           |          |        |
-|*SystemTest*        |           |         |           |          |        |
-|*External*          |           |         |           |          |        |
-|*External.extended* |           |         |           |          |        |
-|*Performance*       |           |         |           |          |        |
-|*Functional*        |           |         |           |          |        |
