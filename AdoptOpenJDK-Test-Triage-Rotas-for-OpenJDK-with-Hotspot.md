@@ -35,15 +35,3 @@
 |*External.extended* |        |         |           |          |        |
 |*Performance*       |        |         |           |          |        |
 |*Functional*        |        |         |           |          |        |
-
-### <a name="head"></a>OpenJDK Head (Hotspot) - Test Triage Rota
-
-|                    | Monday | Tuesday | Wednesday | Thursday | Friday |
-|--------------------|--------|---------|-----------|----------|--------|
-|*OpenJDK.sanity*    |        |         |           |          |        |
-|*OpenJDK.extended*  |        |         |           |          |        |
-|*SystemTest*        |        |         |           |          |        |
-|*External*          |        |         |           |          |        |
-|*External.extended* |        |         |           |          |        |
-|*Performance*       |        |         |           |          |        |
-|*Functional*        |        |         |           |          |        |
