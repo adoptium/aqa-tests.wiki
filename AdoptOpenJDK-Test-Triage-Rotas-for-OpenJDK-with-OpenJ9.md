@@ -4,7 +4,7 @@
 
 |                    |   Monday  | Tuesday | Wednesday | Thursday | Friday |
 |--------------------|-----------|---------|-----------|----------|--------|
-|*OpenJDK.sanity*    |Adam Farley|         |           |          |        |
+|*OpenJDK.sanity*    |           |         |           |          |        |
 |*OpenJDK.extended*  |           |         |           |          |        |
 |*SystemTest*        |           |         |           |          |        |
 |*External*          |           |         |           |          |        |
@@ -16,7 +16,7 @@
 
 |                    |   Monday  | Tuesday | Wednesday | Thursday | Friday |
 |--------------------|-----------|---------|-----------|----------|--------|
-|*OpenJDK.sanity*    |Adam Farley|         |           |          |        |
+|*OpenJDK.sanity*    |           |         |           |          |        |
 |*OpenJDK.extended*  |           |         |           |          |        |
 |*SystemTest*        |           |         |           |          |        |
 |*External*          |           |         |           |          |        |
@@ -28,7 +28,7 @@
 
 |                    |   Monday  | Tuesday | Wednesday | Thursday | Friday |
 |--------------------|-----------|---------|-----------|----------|--------|
-|*OpenJDK.sanity*    |Adam Farley|         |           |          |        |
+|*OpenJDK.sanity*    |           |         |           |          |        |
 |*OpenJDK.extended*  |           |         |           |          |        |
 |*SystemTest*        |           |         |           |          |        |
 |*External*          |           |         |           |          |        |
