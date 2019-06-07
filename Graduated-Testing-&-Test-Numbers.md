@@ -39,7 +39,7 @@ For the most up-to-date view of these subgroups, please refer to the [playlist](
 ### external test group
 | external sanity targets | external extended targets | Notes |
 |----------------|----------------|-----------| 
-|jenkins_test<br/>wildfly_test<br/>lucene_solr_nightly_smoketest<br/>kafka_test<br/>elasticsearch_test<br/>scala_test<br/>tomcat_test<br/>derby_test_junit_all  | openliberty_microprofile_tck<br/>thorntail_microprofile_tck (a.k.a. wildfly): 395 testcases (metrics TCK FAT : 151, config TCK FAT : 53, fault-tolerance TCK FAT : 107, restclient TCK FAT : 56, openapi TCK FAT : 28, where FAT is Functional Acceptance Test)   <br/>payara_microprofile_tck (derived from Glassfish): 683 testcases (Matrics TCK : 150, Config TCK : 125, Fault tolerance TCK : 186, OpenAPI TCK : 222)<br/>  |  | 
+| openliberty_microprofile_tck<br/>thorntail_microprofile_tck (a.k.a. wildfly): 395 testcases (metrics TCK FAT : 151, config TCK FAT : 53, fault-tolerance TCK FAT : 107, restclient TCK FAT : 56, openapi TCK FAT : 28, where FAT is Functional Acceptance Test)   <br/>payara_microprofile_tck (derived from Glassfish): 683 testcases (Matrics TCK : 150, Config TCK : 125, Fault tolerance TCK : 186, OpenAPI TCK : 222)<br/>  |jenkins_test<br/>wildfly_test<br/>lucene_solr_nightly_smoketest<br/>kafka_test<br/>elasticsearch_test<br/>scala_test<br/>tomcat_test<br/>derby_test_junit_all   | 
 
 ### perf test group
 | perf sanity targets | perf extended targets | Notes |
