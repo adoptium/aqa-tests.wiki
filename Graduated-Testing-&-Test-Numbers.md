@@ -44,3 +44,4 @@ For the most up-to-date view of these subgroups, please refer to the [playlist](
 ### perf test group
 | perf sanity targets | perf extended targets | Notes |
 |----------------|----------------|-----------| 
+|dacapo-eclipse, dacapo-h2, dacapo-lusearch-fix, idlemicrobenchmark|remaining 8 dacapo benchmarks and 18 renaissance benchmarks| | 
