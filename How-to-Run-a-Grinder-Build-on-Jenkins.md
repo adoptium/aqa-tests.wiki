@@ -14,7 +14,7 @@
 	*  CUSTOM_TARGET : if TARGET=jdk_custom, you can set this to be the openjdk_regression test class name
 	*  SDK_RESOURCE : relates to which build you wish to test (nightly, releases, customized)
 	*  CUSTOMIZED_SDK_URL : Link to download SDK. This is needed when SDK_RESOURCE=customized 
-<br>Optional, link to download native test libs. (Links can be separated by comma)
+<br>Optional, link to download native test libs. (Links can be separated by a space)
 	*  EXTRA_OPTIONS : set this to append additional JVM options to the test run
 	*  JVM_OPTIONS : set this to replace the JVM options of the test run
 	*  ITERATIONS : number of times to repeat the execution of the test run
