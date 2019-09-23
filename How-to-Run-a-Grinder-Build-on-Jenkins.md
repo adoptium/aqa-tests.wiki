@@ -11,7 +11,7 @@
 	*  JDK_IMPL : different JVM implementations (hotspot, openj9, sap, ibm)
 	*  BUILD_LIST : optional, reduces the amount of directories that will be compiled.  e.g., openjdk, system, perf, external, functional.  Any sub test directory you wish to compile
 	*  TARGET : Note this is related with TESTPROJECT. If TESTPROJECT is set as a specific one, the target must be set as the target or sub-target of that specific project. For example, if TESTPROJECT=openjdk_regression, the target could be something like jdk_math.  Refer to testCaseName in the playlist.xml files for target names.
-	*  CUSTOM_TARGET : if TARGET=jdk_custom, you can set this to be the openjdk_regression test class name
+	*  CUSTOM_TARGET : if TARGET=jdk|hotspot|langtools_custom, you can set this to be the specific test class name. For example test/jdk/java/math/BigInteger/BigIntegerTest.java
 	*  SDK_RESOURCE : relates to which build you wish to test (nightly, releases, customized)
 	*  CUSTOMIZED_SDK_URL : Link to download SDK. This is needed when SDK_RESOURCE=customized 
 <br>Optional, link to download native test libs. (Links can be separated by a space)
