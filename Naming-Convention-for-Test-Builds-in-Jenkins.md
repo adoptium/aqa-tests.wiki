@@ -1,46 +1,57 @@
-To loosely mirror the compile jobs in Jenkins, we will use the following naming convention:
+We use the following naming convention for test jobs in Jenkins:
 
-**version_impl_jobtype_arch_os**
+**Test_version_impl_testLevel.testGroup_arch_os_heapVariant**
 
 Examples: 
-* openjdk8_hs_systemtest_ppc64_aix
-* openjdk9_j9_openjdktest_x86-64_linux
-* openjdk10_hs_openjdktest_x86-64_linux
-* openjdk8_hs_externaltest_extended_x86-64_linux
+* Test_openjdk11_hs_sanity.openjdk_ppc64_aix
+* Test_openjdk8_j9_extended.system_x86-64_mac_xl
+* Test_openjdk11_j9_sanity.functional_x86-64_windows
+* Test_openjdk11_hs_special.external_x86-64_linux
 
 Where each part of the name, can vary with the following values:
 
-version
-* openjdk8
-* openjdk10
-* openjdk11
+Test_`<version>_<impl>_<testLevel>`.`<testGroup>_<arch>_<os>_<heapVariant>`
 
-impl
+`<version>`
+* openjdk8
+* openjdk11
+* openjdk14
+
+`<impl>`
 * hs (hotspot)
 * j9 (openj9)
-* sap (sap)
+* corretto (corretto)
 
-jobtype
-* openjdktest
-* systemtest
-* externaltest 
-* externaltest_extended
-* perftest
-* jcktest
+`<testLevel>`
+* sanity
+* extended
+* special
 
-arch
+`<testGroup>`
+* openjdk
+* system
+* external 
+* functional
+* perf
+* jck
+
+`<arch>`
 * x86-64
+* x86-32
 * s390x
 * ppc64le
 * ppc64
 * aarch64
 * aarch32
 
-os
+`<os>`
 * linux
-* macos
+* mac
 * windows
 * aix
 * solaris
-* docker (need more detail here)
+
+`<heapVariant>` (optional)
+* xl (for openj9 large heap builds)
+
 
