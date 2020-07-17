@@ -16,9 +16,9 @@ The numbers vary slightly depending on the jdk version and platforms, but for th
 |----------------|----------------|-----------|------------------------------|----------------|----------|----|
 |openjdk| 8 | ~1860 | 23 | ~2260 | all | jdk_custom and langtools_custom targets allow for running individual test classes | 
 |system| 89 | 4454 (bare number) / ~20,000 (with variants) | 27| 482 (bare number) / ~5000 (with variants) | all |total: 4936 (bare number)/ 25,040 (with variants) / 31,727,361 (variants with repetitions), extended: 11 targets all jdk impls, 16 are openj9 specific | 
-|external|8| ~40,000 | 3 |  |xLinux_docker | sanity targets are functional suites from applications, extended are microprofile tcks (which are actually being run nightly) | 
-|perf| 2 |  | 1 | | xLinux |full benchmark suites currently disabled | 
-|functional|168| ~20,000| 295 | | all |not enabled in automated runs at AdoptOpenJDK, used only in Grinders for now (running nightly at openj9)| 
+|external|5| ~25,000 | 12 | ~60,000   |xLinux_docker, plinux_docker | sanity targets are microprofile tcks (which are actually being run nightly), extended are functional suites from applications  | 
+|perf| 8 |  | 25 | | all | microbenches are in special.perf  | 
+|functional| 301 | ~25,000 | 364 | ~3250 | all |not enabled in automated runs at AdoptOpenJDK, used only in Grinders for now (running nightly at openj9)| 
 
 This wiki does not include the compliance test numbers in the listing (typically 70,000-90,000 tests per release, varies by jdk version). 
 
