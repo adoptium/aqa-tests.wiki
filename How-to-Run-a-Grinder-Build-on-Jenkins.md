@@ -17,7 +17,7 @@
 	*  EXTRA_OPTIONS : set this to append additional JVM options to the test run
 	*  JVM_OPTIONS : set this to replace the JVM options of the test run
 	*  ITERATIONS : number of times to repeat the execution of the test run (on one machine)
-	*  IS_PARALLEL: when used with ITERATIONS, the test will be executed in parallel (on different machines)
+	*  PARALLEL: several modes of parallelization supported [None|Dynamic|Subdir|NodesByIterations], where None -> "run tests serially", Dynamic -> "try to retrieve test execution times and dynamically calculate how to divide tests across NUM_MACHINES", Subdir -> "for nested test directories like external, divide and run parallel by sub-directories" and NodesByIterations -> "run ITERATIONS of a test across NUM_MACHINES"
 	*  LABEL : if left blank, any machine matching the PLATFORM labels will be selected
 	*  OPENJ9_REPO : optional, your fork of the eclipse/openj9 repo
 	*  OPENJ9_BRANCH : optional, your branch off your fork of eclipse/openj9 repo
