@@ -35,3 +35,14 @@
 		
 *   As a general rule, if you want a finer granularity, as in, if only want to run a specific test, you can set TARGET=jdk\_custom and CUSTOM_TARGET=jdk/test/java/math/BigInteger/LargeValueExceptions.java to rerun that particular test class
 *   If you want to run a directory of tests, TARGET=jdk\_custom and CUSTOM_TARGET=jdk/test/java/math/BigInteger to run the test cases within that directory
+
+## Running `system_custom` in a Grinder: 
+For running STF based system tests using `system_custom` target in a Grinder, please ensure the following is set: 
+	* BUILD_LIST=system
+	* TARGET=system_custom
+	* CUSTOM_TARGET=-test=<stf_test_class_name>
+              - Optionally, if test requires arguments, CUSTOM_TARGET=-test=<stf_test_class_name>  -test-args="x=a,y=b" (e.g. CUSTOM_TARGET=-test=MathLoadTest -test-args="workload=math,timeLimit=5m")
+
+* Note 1: `<stf_test_class_name>` should be the name of the STF class to run, not a Playlist target name. For example, if you want to re-run [ClassLoadingTest_5m](https://github.com/AdoptOpenJDK/openjdk-tests/blob/517467de209aae47db938d4d2b58f45727912322/system/otherLoadTest/playlist.xml#L57), using system_custom, you can simply copy the last portion of the command line from the playlist (e.g. `-test=ClassloadingLoadTest -test-args="timeLimit=5m"`) for CUSTOM_TARGERT. 
+* Note 2: For running the `MiniMix` test on JDK 9+, please specify 
+	* EXTRA_OPTIONS=--add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/java.io=ALL-UNNAMED
