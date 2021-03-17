@@ -37,7 +37,7 @@
 *   If you want to run a directory of tests, TARGET=jdk\_custom and CUSTOM_TARGET=jdk/test/java/math/BigInteger to run the test cases within that directory
 
 ## Running `system_custom` in a Grinder: 
-For running STF based system tests using `system_custom` target in a Grinder, please ensure the following is set: 
+* For running STF based system tests using `system_custom` target in a Grinder, please ensure the following is set: 
 	* BUILD_LIST=system
 	* TARGET=system_custom
 	* CUSTOM_TARGET=-test=<stf_test_class_name>
