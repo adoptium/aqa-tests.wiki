@@ -12,5 +12,5 @@ We write a piece of code to monitor tweets for test requests that follow a parti
 
 Useful learning activities include:
 - familiarize yourself with and [play with Docker](https://www.docker.com/play-with-docker)
-- try to run external tests locally 
+- try to run AQA external tests locally following these instructions: [Running external tests locally](https://github.com/AdoptOpenJDK/openjdk-tests/blob/master/external/README.md#running-external-tests-locally)
 - familiarize yourself with [Twitter API documentation](https://developer.twitter.com/en/docs/twitter-api) (focus on Twitter API v2 early access)
