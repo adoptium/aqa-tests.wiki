@@ -14,3 +14,9 @@ Useful learning activities include:
 - familiarize yourself with and [play with Docker](https://www.docker.com/play-with-docker)
 - try to run AQA external tests locally following these instructions: [Running external tests locally](https://github.com/AdoptOpenJDK/openjdk-tests/blob/master/external/README.md#running-external-tests-locally)
 - familiarize yourself with [Twitter API documentation](https://developer.twitter.com/en/docs/twitter-api) (focus on Twitter API v2 early access)
+
+-------------
+
+Sayani Mallick is the intern on this project.
+
+Lan Xia, Sophia Guo and Shelley Lambert are mentors on this project.
