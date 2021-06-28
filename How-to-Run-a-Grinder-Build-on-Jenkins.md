@@ -17,9 +17,9 @@
 	*  EXTRA_OPTIONS : set this to append additional JVM options to the test run
 <br>In general, JVM options can be directly used. For system tests, the special characters may need to be escaped in EXTRA_OPTIONS and JVM_OPTIONS.
                             <br>Example 1:<br>
-                            '-Xjit:count=0,\{java/lang/reflect/Method.getParameterAnnotations*\}\(traceFull,log=getParameterAnnotations.log\)'
+                            `'-Xjit:count=0,\{java/lang/reflect/Method.getParameterAnnotations*\}\(traceFull,log=getParameterAnnotations.log\)'`
                             <br>Example 2:<br>
-                            -Xjit:\"{java/util/HashMap.*}(optlevel=noopt)\"
+                            `-Xjit:\"{java/util/HashMap.*}(optlevel=noopt)\"`
 	*  JVM_OPTIONS : set this to replace the JVM options of the test run
 	*  ITERATIONS : number of times to repeat the execution of the test run (on one machine)
 	*  PARALLEL: several modes of parallelization supported [None|Dynamic|Subdir|NodesByIterations], where None -> "run tests serially", Dynamic -> "try to retrieve test execution times and dynamically calculate how to divide tests across NUM_MACHINES", Subdir -> "for nested test directories like external, divide and run parallel by sub-directories" and NodesByIterations -> "run ITERATIONS of a test across NUM_MACHINES"
