@@ -5,6 +5,9 @@ Following that, we currently have developed ways of parsing various benchmark re
 
 ## Some learning materials that will be useful
 - Adoptium Performance Testing README - https://github.com/adoptium/aqa-tests/tree/master/perf#adoptium-performance-testing
+- Dacapo benchmark information: http://dacapobench.sourceforge.net/
+- Renaissance benchmark information: https://github.com/renaissance-benchmarks/renaissance#renaissance-benchmark-suite
+
 
 ## Mentors
 Project mentors are Stewart Addison, Awsaf Arefin Sakif and Shelley Lambert.
