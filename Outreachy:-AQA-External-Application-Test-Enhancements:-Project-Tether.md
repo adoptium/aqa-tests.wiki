@@ -5,6 +5,8 @@ This project builds upon a previous Outreachy project called "[Tweetest](https:/
 ## Some learning materials that will be useful
 
 - External third-party container tests README - https://github.com/adoptium/aqa-tests/tree/master/external#external-third-party-container-tests
+- FreeCodeCamp Docker Tutorial - https://www.youtube.com/watch?v=fqMOX6JJhGo
+
 
 
 ## Mentors
