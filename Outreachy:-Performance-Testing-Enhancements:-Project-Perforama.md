@@ -4,10 +4,16 @@ We currently run many different open-source performance benchmarks at the projec
 Following that, we currently have developed ways of parsing various benchmark results and use a 3rd party charting library to visualize the results.  There are several enhancements that we would like to add to these existing interactive charts to make it easier to determine root cause of performance regressions.  This would be the second aspect of the project proposal, if time allows.  The codebase for this portion of the project is in the [aqa-test-tools](https://github.com/adoptium/aqa-test-tools) repository.
 
 ## Some learning materials that will be useful
-- Adoptium Performance Testing README - https://github.com/adoptium/aqa-tests/tree/master/perf#adoptium-performance-testing
+
+Adoptium Performance Testing README:
+- https://github.com/adoptium/aqa-tests/tree/master/perf#adoptium-performance-testing
+
+Information about some benchmark suites we are currently running:
 - Dacapo benchmark information: http://dacapobench.sourceforge.net/
 - Renaissance benchmark information: https://github.com/renaissance-benchmarks/renaissance#renaissance-benchmark-suite
 
+Information about adding parsers for new types of benchmarks in Test Results Summary Service (TRSS):
+- Code for parsing and displaying benchmark results in TRSS / https://github.com/adoptium/aqa-test-tools/blob/master/TestResultSummaryService/parsers/BenchmarkMetric.js
 
 ## Mentors
 Project mentors are Stewart Addison, Awsaf Arefin Sakif and Shelley Lambert.
