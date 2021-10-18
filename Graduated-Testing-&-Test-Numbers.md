@@ -12,7 +12,7 @@ The numbers vary slightly depending on the jdk version and platforms, but for th
 **sanity + extended = per release** (sanity triggered automatically, extended triggered manually at present, eventually to be triggered by release pipelines when we have sufficient machine resources) <br/>  
 
 ## Test Numbers 
-| Test group   | # of sanity targets     | # of sanity tests  | # of extended targets   | # of extended tests | # of special targets | # of special tests | Platforms | Notes  |
+| Test group   | # of sanity targets     | # of sanity test cases  | # of extended targets   | # of extended test cases | # of special targets | # of special test cases | Platforms | Notes  |
 |----------------|----------------|-----------|------------------------------|----------------|---------- |----|----|----|
 |openjdk| 8 | ~1860 | 23 | ~2260 | | | all | jdk_custom and langtools_custom targets allow for running individual test classes | 
 |system| 89 | 4454 (bare number) / ~20,000 (with variants) | 27| 482 (bare number) / ~5000 (with variants) | 366 | | all |total: 4936 (bare number)/ 25,040 (with variants) / 31,727,361 (variants with repetitions), extended: 11 targets all jdk impls, 16 are openj9 specific | 
