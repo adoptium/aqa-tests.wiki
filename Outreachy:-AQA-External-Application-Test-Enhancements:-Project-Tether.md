@@ -12,6 +12,8 @@ External tests README (goals of these tests):
 Become familiar with Docker:
 - FreeCodeCamp Docker Tutorial / https://www.youtube.com/watch?v=fqMOX6JJhGo
 
+Link to Project Tether Q&A session:
+- Q&A session [recording](https://bluejeans.com/s/jQjvdkMT7zX)
 
 
 ## Mentors
