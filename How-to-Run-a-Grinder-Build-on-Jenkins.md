@@ -22,7 +22,11 @@
                             `-Xjit:\"{java/util/HashMap.*}(optlevel=noopt)\"`
 	*  JVM_OPTIONS : set this to replace the JVM options of the test run
 	*  ITERATIONS : number of times to repeat the execution of the test run (on one machine)
-	*  PARALLEL: several modes of parallelization supported [None|Dynamic|Subdir|NodesByIterations], where **None** -> "run tests serially", **Dynamic** -> "when running multiple targets, try to retrieve test execution times and dynamically calculate how to divide tests across NUM_MACHINES", **Subdir** -> "for nested test directories like external, divide and run parallel by sub-directories" and **NodesByIterations** -> "when running a single target, run ITERATIONS of a test across NUM_MACHINES"
+	*  PARALLEL: several modes of parallelization supported [None|Dynamic|Subdir|NodesByIterations], where: 
+		*  **None** -> "run tests serially"
+		*  **Dynamic** -> "when running multiple targets, try to retrieve test execution times and dynamically calculate how to divide tests across NUM_MACHINES"
+		*  **Subdir** -> "for nested test directories like external, divide and run parallel by sub-directories" 
+		*  **NodesByIterations** -> "when running a single target, run ITERATIONS of a test across NUM_MACHINES"
 	*  LABEL : if left blank, any machine matching the PLATFORM labels will be selected
 	*  OPENJ9_REPO : optional, your fork of the eclipse/openj9 repo
 	*  OPENJ9_BRANCH : optional, your branch off your fork of eclipse/openj9 repo
