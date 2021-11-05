@@ -15,5 +15,8 @@ Information about some benchmark suites we are currently running:
 Information about adding parsers for new types of benchmarks in Test Results Summary Service (TRSS):
 - Code for parsing and displaying benchmark results in TRSS / https://github.com/adoptium/aqa-test-tools/blob/master/TestResultSummaryService/parsers/BenchmarkMetric.js
 
+Project Perforama Q&A session 
+- Q&A [recording link](https://bluejeans.com/s/9Av2MzivqV5)
+
 ## Mentors
 Project mentors are Stewart Addison, Awsaf Arefin Sakif and Shelley Lambert.
