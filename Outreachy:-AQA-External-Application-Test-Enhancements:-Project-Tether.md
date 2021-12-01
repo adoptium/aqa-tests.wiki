@@ -18,4 +18,4 @@ Link to Project Tether Q&A session:
 
 ## Mentors
 
-Project mentors are Lan Xia, Sophia Guo and Shelley Lambert.
+Project mentors are Lan Xia, Sophia Guo, Joey Li and Shelley Lambert.
