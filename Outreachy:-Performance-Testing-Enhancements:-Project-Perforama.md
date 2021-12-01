@@ -19,4 +19,4 @@ Project Perforama Q&A session
 - Q&A [recording link](https://bluejeans.com/s/9Av2MzivqV5)
 
 ## Mentors
-Project mentors are Stewart Addison, Awsaf Arefin Sakif, Lan Xia and Shelley Lambert.
+Project mentors are Stewart Addison, Awsaf Arefin Sakif, Lan Xia, Joey Li and Shelley Lambert.
