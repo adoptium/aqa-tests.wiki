@@ -15,7 +15,7 @@
 	*  CUSTOMIZED_SDK_URL : Link to download SDK. This is needed when SDK_RESOURCE=customized 
 <br>Optional, link to download native test libs. (Links can be separated by a space)
 	*  EXTRA_OPTIONS : set this to append additional JVM options to the test run
-<br>In general, JVM options can be directly used. For system tests, the special characters may need to be escaped in EXTRA_OPTIONS and JVM_OPTIONS.
+<br>In general, JVM options can be directly used. Please try to use JVM options as it is. For example, `-Xaot:{jdk/incubator/vector/*Vector*Mask.lambda*anyTrue*}(traceFull,traceRelocatableDataCG,traceRelocatableDataDetailsCG,log=log.trc)` can be directly used for **openjdk tests**. However, for **system tests**, the special characters may need to be escaped in EXTRA_OPTIONS and JVM_OPTIONS.
                             <br>Example 1:<br>
                             `'-Xjit:count=0,\{java/lang/reflect/Method.getParameterAnnotations*\}\(traceFull,log=getParameterAnnotations.log\)'`
                             <br>Example 2:<br>
