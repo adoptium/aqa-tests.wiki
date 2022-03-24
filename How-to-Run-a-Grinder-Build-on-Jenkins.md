@@ -32,6 +32,7 @@
 	*  OPENJ9_BRANCH : optional, your branch off your fork of eclipse/openj9 repo
 	*  TEST_FLAG: optional. Only set to JITAAS for testing JITAAS SDK
 	*  ARCHIVE_TEST_RESULTS: optional. If checked, the test outputs will be archived regardless of the test result
+        *  For testing with multiple machines (only 2 machines are supported atm), the client machine can be set in RELATED_NODES
 
 ## Common scenario: Rerun an openjdk regression test that was failing
 * You can find "**Rerun in Grinder**" links in 2 locations on the job that fails.  
