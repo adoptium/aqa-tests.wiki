@@ -17,3 +17,6 @@ TKG queries the machine for information about the platform and resources availab
 For compiling native test material (which exists in openjdk and system test material), a few additional changes may be needed, if the platform needs specific compiler args or configuration.
 
 TODO: share links to PRs for examples of these changes (in aqa-systemtest/STF), essentially looking at other similar changes to native makefiles, such as [openjdk.test.modularity/src/tests/com.test.jlink/native/makefile](https://github.com/adoptium/aqa-systemtest/blob/master/openjdk.test.modularity/src/tests/com.test.jlink/native/makefile).  See also [STF PR](https://github.com/adoptium/STF/pull/117).
+
+## Other Complications
+See https://github.com/adoptium/aqa-tests/issues/2224 for an example of an unsolved 'complication'
