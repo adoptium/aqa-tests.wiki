@@ -20,7 +20,7 @@ The numbers vary slightly depending on the jdk version and platforms, but for th
 |perf| 8 |  | 25 | | 48 | | all | microbenches are in special.perf  | 
 |functional| 301 | ~25,000 | 364 | ~3250 | 371 | | all |not enabled in automated runs at AdoptOpenJDK, used only in Grinders for now (running nightly at openj9)| 
 
-This wiki does not include the compliance test numbers in the listing (~70,000-100,000 tests per release, varies by jdk version). 
+This wiki does not include the compliance test numbers in the listing (~70,000-120,000 tests per release, varies by jdk version). 
 
 ## Details on Test Sub-groups
 ### openjdk test group
