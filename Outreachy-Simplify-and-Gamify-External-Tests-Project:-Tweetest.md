@@ -16,7 +16,8 @@ Useful learning activities include:
 - familiarize yourself with [Twitter API documentation](https://developer.twitter.com/en/docs/twitter-api) (focus on Twitter API v2 early access)
 
 -------------
+## Participants: 
 
-Sayani Mallick is the intern on this project.
+Intern: Sayani Mallick
 
-Lan Xia, Sophia Guo and Shelley Lambert are mentors on this project.
+Mentors: Lan Xia, Sophia Guo and Shelley Lambert
