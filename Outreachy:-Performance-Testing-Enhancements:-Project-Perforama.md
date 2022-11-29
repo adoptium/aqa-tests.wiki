@@ -18,5 +18,8 @@ Information about adding parsers for new types of benchmarks in Test Results Sum
 Project Perforama Q&A session 
 - Q&A [recording link](https://bluejeans.com/s/9Av2MzivqV5)
 
-## Mentors
-Project mentors are Stewart Addison, Awsaf Arefin Sakif, Lan Xia, Joey Li and Shelley Lambert.
+## Participants
+
+Intern: Azah Norbline
+
+Mentors: Stewart Addison, Awsaf Arefin Sakif, Lan Xia, Joey Li and Shelley Lambert
