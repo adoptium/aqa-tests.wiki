@@ -18,6 +18,6 @@ Link to Project Tether Q&A session:
 
 ## Participants
 
-Interns: Joan Njeri, Azah Norbline
+Interns: Joan Njeri, Lizy
 
 Mentors: Lan Xia, Sophia Guo, Joey Li, Longyu Zhang and Shelley Lambert
