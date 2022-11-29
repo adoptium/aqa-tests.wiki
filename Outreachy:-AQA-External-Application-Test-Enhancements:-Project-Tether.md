@@ -16,6 +16,8 @@ Link to Project Tether Q&A session:
 - Q&A session [recording](https://bluejeans.com/s/jQjvdkMT7zX)
 
 
-## Mentors
+## Participants
 
-Project mentors are Lan Xia, Sophia Guo, Joey Li, Longyu Zhang and Shelley Lambert.
+Interns: Joan Njeri, Azah Norbline
+
+Mentors: Lan Xia, Sophia Guo, Joey Li, Longyu Zhang and Shelley Lambert
