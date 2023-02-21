@@ -1,6 +1,6 @@
 # How to run a Grinder test job at AdoptOpenJDK
 
-## Using [AdoptOpenJDK Grinder job](https://ci.adoptopenjdk.net/view/Test_grinder/job/Grinder/) to test your new CS or rerun a test.  These instructions also apply to Grinder jobs at the openj9 Jenkins server (and internal servers).
+## Using [Adoptium Grinder job](https://ci.adoptium.net/view/Test_grinder/job/Grinder/) to test your new CS or rerun a test.  These instructions also apply to Grinder jobs at the Openj9 Jenkins server (and internal servers).
 
 * Click [Build with Parameters](https://ci.adoptopenjdk.net/view/Test_grinder/job/Grinder/build?delay=0sec), or go to the Grinder job in your internal Jenkins instance and set your own parameters: 
 	*  ADOPTOPENJDK_REPO : optional: your fork of openjdk-tests
