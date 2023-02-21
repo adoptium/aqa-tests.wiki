@@ -1,16 +1,18 @@
 # How to run a Grinder test job at AdoptOpenJDK
 
-## Using [Adoptium Grinder job](https://ci.adoptium.net/view/Test_grinder/job/Grinder/) to test your new CS or rerun a test.  These instructions also apply to Grinder jobs at the Openj9 Jenkins server (and internal servers).
+## [Adoptium Grinder job](https://ci.adoptium.net/view/Test_grinder/job/Grinder/) to test new features or debug/rerun failing tests  
 
-* Click [Build with Parameters](https://ci.adoptopenjdk.net/view/Test_grinder/job/Grinder/build?delay=0sec), or go to the Grinder job in your internal Jenkins instance and set your own parameters: 
-	*  ADOPTOPENJDK_REPO : optional: your fork of openjdk-tests
-	*  ADOPTOPENJDK_BRANCH : optional, your branch off of your fork of openjdk-tests
+These instructions also apply to Grinder jobs at the Openj9 Jenkins server (and internal servers).
+
+* Click [Build with Parameters](https://ci.adoptium.net/view/Test_grinder/job/Grinder/build?delay=0sec), or go to the Grinder job in your internal Jenkins instance and set your own parameters: 
+	*  ADOPTOPENJDK_REPO : optional: your fork of aqa-tests
+	*  ADOPTOPENJDK_BRANCH : optional, your branch off of your fork of aqa-tests
 	*  PLATFORM : required, platform on which to run the test (used to determine machines labels to find machines on which to run)
 	*  JDK_VERSION : (required, JDK_VERSION that matches your SDK. e.g., 8, 9, 10, 11, 12)
 	*  JDK_IMPL : different JVM implementations (hotspot, openj9, sap, ibm)
 	*  BUILD_LIST : optional, reduces the amount of directories that will be compiled.  e.g., openjdk, system, perf, external, functional.  Any sub test directory you wish to compile
-	*  TARGET : required, which test target you want to run.  Top-level targets such as sanity.openjdk, extended.system are inappropriate for Grinders as they contain so many sub-targets and have a long execution time.  Test targets are defined in playlist.xml files (example jdk_math or [jdk_custom](https://github.com/AdoptOpenJDK/openjdk-tests/blob/master/openjdk/playlist.xml#L18)).  Refer to testCaseName in the playlist.xml files for the values to use for the TARGET parameter.
-	*  CUSTOM_TARGET : if TARGET=jdk_custom|hotspot_custom|langtools_custom, you can set this to be the specific test class name. For example test/jdk/java/math/BigInteger/BigIntegerTest.java
+	*  TARGET : required, which test target you want to run.  Top-level targets such as sanity.openjdk, extended.system are inappropriate for Grinders as they contain so many sub-targets and have a long execution time.  Test targets are defined in playlist.xml files (example jdk_math or [jdk_custom](https://github.com/adoptium/aqa-tests/blob/master/openjdk/playlist.xml#L18)).  Refer to testCaseName in the playlist.xml files for the values to use for the TARGET parameter.
+	*  CUSTOM_TARGET : if TARGET=jdk_custom|hotspot_custom|langtools_custom, you can set this to be the specific test class name (or test directory or space-separated list of test classes). For example test/jdk/java/math/BigInteger/BigIntegerTest.java
 	*  SDK_RESOURCE : relates to which build you wish to test (nightly, releases, customized)
 	*  CUSTOMIZED_SDK_URL : Link to download SDK. This is needed when SDK_RESOURCE=customized 
 <br>Optional, link to download native test libs. (Links can be separated by a space)
@@ -36,9 +38,9 @@
 
 ## Common scenario: Rerun an openjdk regression test that was failing
 * You can find "**Rerun in Grinder**" links in 2 locations on the job that fails.  
-	*  near the top of the job page, before the test run is complete, the "Rerun in Grinder" link of the entire job is posted.  Clicking on that link opens a Grinder with pre-populated fields, but it sets the TARGET as the entire target used by the job (example, TARGET=sanity.openjdk). <img src="https://github.com/AdoptOpenJDK/openjdk-tests/blob/master/doc/diagrams/failedTestJob.png" alt="failedTestJob" width="600"/>
+	*  near the top of the job page, before the test run is complete, the "Rerun in Grinder" link of the entire job is posted.  Clicking on that link opens a Grinder with pre-populated fields, but it sets the TARGET as the entire target used by the job (example, TARGET=sanity.openjdk). <img src="https://github.com/adoptium/aqa-tests/blob/master/doc/diagrams/failedTestJob.png" alt="failedTestJob" width="600"/>
 	*  at the bottom of the console output of the test run.  Those links will show the test targets that failed.  (example, TARGET=jdk_math which is one of the several targets that are contained in the sanity.openjdk set). 
-	<img src="https://github.com/AdoptOpenJDK/openjdk-tests/blob/master/doc/diagrams/consoleFailedTest.png" alt="consoleFailedTest" width="600"/> 
+	<img src="https://github.com/adoptium/aqa-tests/blob/master/doc/diagrams/consoleFailedTest.png" alt="consoleFailedTest" width="600"/> 
 
 * To rerun a single test case in the openjdk group (for example the test case java/math/BigInteger/LargeValueExceptions.java, group jdk\_math for example), click on either rerun link described above (so that the most of the other parameters used in the failing tests are pre-populated and then edit any parameters you want to be able to run a particular variation of the previous run.  In this case, you can set TARGET=jdk\_custom and CUSTOM_TARGET=java/math/BigInteger/LargeValueExceptions.java to rerun just that particular test class.
 * In the case you want to rerun on a particular machine that the test failed on, because the test seems to only fail on particular machines, you could change LABEL=`hostname` for our example, LABEL=test-godaddy-centos7-x64-2
@@ -53,4 +55,4 @@
 	* CUSTOM_TARGET=-test=<stf_test_class_name>
               - Optionally, if test requires arguments, CUSTOM_TARGET=-test=<stf_test_class_name>  -test-args="x=a,y=b" (e.g. CUSTOM_TARGET=-test=MathLoadTest -test-args="workload=math,timeLimit=5m")
 
-* Note : `<stf_test_class_name>` should be the name of the STF class to run, not a Playlist target name. For example, if you want to re-run [ClassLoadingTest_5m](https://github.com/AdoptOpenJDK/openjdk-tests/blob/517467de209aae47db938d4d2b58f45727912322/system/otherLoadTest/playlist.xml#L57), using system_custom, you can simply copy the last portion of the command line from the playlist (e.g. `-test=ClassloadingLoadTest -test-args="timeLimit=5m"`) for CUSTOM_TARGET. 
+* Note : `<stf_test_class_name>` should be the name of the STF class to run, not a Playlist target name. For example, if you want to re-run [ClassLoadingTest_5m](https://github.com/adoptium/aqa-tests/blob/517467de209aae47db938d4d2b58f45727912322/system/otherLoadTest/playlist.xml#L57), using system_custom, you can simply copy the last portion of the command line from the playlist (e.g. `-test=ClassloadingLoadTest -test-args="timeLimit=5m"`) for CUSTOM_TARGET. 
