@@ -1,4 +1,4 @@
-# How to run a Grinder test job at AdoptOpenJDK
+# How to run a Grinder test job at Adoptium
 
 ## [Adoptium Grinder job](https://ci.adoptium.net/view/Test_grinder/job/Grinder/) to test new features or debug/rerun failing tests  
 
