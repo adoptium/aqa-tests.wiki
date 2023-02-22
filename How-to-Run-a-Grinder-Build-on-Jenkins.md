@@ -6,7 +6,8 @@
     2. [Run system_custom target](#runSystemCustom)
 2. [Reference](#reference)
     1. [Access Permissions](#permissions)
-    2. [Input Parameters](#parameters)
+    2. [Grouping and Granularity](#groupGranularity)
+    3. [Input Parameters](#parameters)
         1. [Test Repositories](#testRepos)
         2. [Non-AQA Test Repositories](#vendorRepos)
         3. [Platform and Machine Selection](#platformsMachines)
@@ -15,7 +16,7 @@
         6. [Additional Test Options](#testOptions)
         7. [Test Parallelization](#testParallelization)
         8. [Post Run](#postRun)
-    3. [Grinder Etiquette](#grinderEtiquette)
+    4. [Grinder Etiquette](#grinderEtiquette)
 
 <a name="quickStart"></a>
 ## Quick Start Documentation
@@ -56,6 +57,12 @@ These instructions describe running Grinder jobs at ci.adoptium.net but also loo
 <a name="permissions"></a>
 ### Access Permissions
 For access permissions to the Grinder job at ci.adoptium.net, you need to be added to the test-triage Github team (requires [2FA](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication) on your Github account).
+
+<a name="groupGranularity"></a>
+### Grouping and Granularity 
+We have many tests, so it is important to be able to slice and dice them in different ways in order to be efficient with testing, debugging and triage.  Tests are organized into groups typically based on where they came from and what type of test they are [openjdk|perf|system|functional|external].  
+
+<img width="726" alt="groupGranularity" src="https://user-images.githubusercontent.com/2836948/220690573-bacaa5ce-a98f-4ac1-a357-59a0571693f1.png">
 
 <a name="parameters"></a>
 ### Input Parameters
