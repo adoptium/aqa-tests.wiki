@@ -15,6 +15,7 @@
         6. [Additional Test Options](#testOptions)
         7. [Test Parallelization](#testParallelization)
         8. [Post Run](#postRun)
+    3. [Grinder Etiquette](#grinderEtiquette)
 
 <a name="quickStart"></a>
 ## Quick Start Documentation
@@ -168,5 +169,10 @@ Parameters to determine what to do with post run artifacts.
 * RERUN_ITERATIONS : optional, if set, indicates that when test targets fail, they are to be rerun this many times
 * RELATED_NODES :  setting the client machine label for use in client/server testing
 
+<a name="grinderEtiquette"></a>
+### Grinder Etiquette
 
- 
+1. When possible, avoid running top-level targets (all of sanity.openjdk tests, etc, since we have nightly runs for those), or runs with 100x+ ITERATIONS.  These can take hours, and will block the regular testing, especially on platforms where we have few machines.
+2. Do not mark Grinder runs as “keep forever”, there is a limited amount of space on Jenkins master.  Download any artifacts you need from your run as soon as it finishes to attach to issues, etc, and consider the Jenkins job transient.
+3. When reporting failures in issues, understand that Grinder jobs are transient (not kept for long on Jenkins).  Sharing a link to the Grinder is only useful for a short time.  Share the "Rerun in Grinder" link which has details of the impl/version/test target, output statistics & test artifacts in the issue, those are more concrete items when reproducing failures.  For openjdk test failures, here are some useful triage instructions: https://github.com/AdoptOpenJDK/openjdk-tests/wiki/Guidance-for-Creating-OpenJDK-Test-Defects.
+4. Pro-actively delete Grinder runs that you do not need (setup fails, or mistake in target, etc).  We keep last 50 runs, and if you delete your unneeded runs immediately, other jobs will stay a little bit longer giving others more time to grab artifacts.
