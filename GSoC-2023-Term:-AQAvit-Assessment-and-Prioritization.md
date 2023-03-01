@@ -3,10 +3,17 @@ Related to [Measure the effectiveness and efficiency of our testing](https://git
 This project proposal would have a GSoC intern look at various ways that we assess the test material that we include.
 
 
-Part 1: Determine an initial set of KPIs to use for this project
-Part 2: Investigate the current best practices and available open-source tools that could potentially be used
-Part 3: Integrate open-source tooling and/or create scripts/tools that collect and compare the KPIs and generate standard form of report (and can be scheduled to run regularly)
-Part 4: Document the outcomes of the project
+### Part 1: KPIs
+Determine an initial set of KPIs to use within the scope of this project
+
+### Part 2: Assess state of the art
+Investigate the current state of the art and available open-source tools that could potentially be used
+
+### Part 3: Integrate and Create Tools
+Integrate open-source tooling and/or create scripts/tools that collect and compare the KPIs and generate standard form of report (and can be scheduled to run regularly)
+
+### Part 4: Document
+Document the outcomes of the project
  
 
 
