@@ -15,6 +15,8 @@ Integrate open-source tooling and/or create scripts/tools that collect and compa
 ### Part 4: Document
 Document the outcomes of the project
  
+Mentors: Lan Xia, Renfei Wang, Shelley Lambert
 
+Additional consultant mentors: Sophia Guo
 
  
