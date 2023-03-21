@@ -2,6 +2,8 @@ Related to [Measure the effectiveness and efficiency of our testing](https://git
 
 This project proposal would have a GSoC intern look at various ways that we assess the test material that we include.  This project aims to provide us with tools and ways to help answer the question: "how effective is this test at finding defects?".
 
+This project is proposed to be 350 hrs.
+
 
 ### Part 1: KPIs
 Determine an initial set of KPIs to use within the scope of this project
