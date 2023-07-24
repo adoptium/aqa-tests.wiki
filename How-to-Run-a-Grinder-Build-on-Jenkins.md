@@ -2,7 +2,7 @@
 
 # Table of contents
 1. [Quick Start](#quickStart)
-    1. [Rerun OpenJDK tests](#rerunOpenJDK)
+    1. [Rerun OpenJDK tests](#[rerunOpenJDK](#rerun-a-failing-openjdk-regression-test))
     2. [Run system_custom target](#runSystemCustom)
 2. [Reference](#reference)
     1. [Access Permissions](#permissions)
