@@ -1,7 +1,12 @@
 ## Overview
-One way to leverage the AQAvit test pipelines in Jenkins is to use the [aqaTestPipeline.groovy](https://github.com/adoptium/aqa-tests/blob/master/buildenv/jenkins/aqaTestPipeline.groovy) script.
+One way to generate and leverage the AQAvit test pipelines in Jenkins is to use the [aqaTestPipeline.groovy](https://github.com/adoptium/aqa-tests/blob/master/buildenv/jenkins/aqaTestPipeline.groovy) script.
 
-Once you have setup this pipeline in your Jenkins server, it acts as a parent job that generates AQAvit test pipeline jobs as child jobs in Jenkins.  The hierarchy of the job tree is determined by the parameters you provide to the AQA_Test_Pipeline, for example, this instance #254 was launched with 
+Once you have setup this pipeline in your Jenkins server, it acts as a parent job that generates AQAvit test pipeline jobs as child jobs in Jenkins.  
+
+The set of parameters that this 'parent job' takes are defined in the groovy script. 
+
+
+The hierarchy of the job tree is determined by the parameters you provide to the AQA_Test_Pipeline, for example, this instance #254 was launched with 
 
 - PLATFORMS=x86-64_linux 
 - TARGETS=sanity.functional,extended.functional,special.functional,sanity.openjdk,extended.openjdk,sanity.system,extended.system,sanity.perf,extended.perf
