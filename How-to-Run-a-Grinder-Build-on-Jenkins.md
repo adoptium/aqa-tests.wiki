@@ -117,7 +117,7 @@ Specify where to pick up JDK from and provide extra details if taking from upstr
 * SDK_RESOURCE : required, choice between upstream|releases|nightly|customized 
 * JDK_VERSION : required, JDK_VERSION that matches the JDK binary under test e.g., 8, 11, 17, etc
 * JDK_IMPL : required, different JVM implementations (hotspot, openj9, sap, ibm)
-* CUSTOMIZED_SDK_URL : optional, use when SDK_RESOURCE=customized, URL to a JDK binary to use for testing, optional, include space-separated link to download native test libs. 
+* CUSTOMIZED_SDK_URL : optional, use when SDK_RESOURCE=customized, URL to a JDK binary to use for testing, optional, include space-separated link to download native test libs or JRE (if using a different JRE than the one packaged with JDK used for compilation)
 * CUSTOMIZED_SDK_URL_CREDENTIAL_ID : optional, if needed to access CUSTOMIZED_SDK_URL binary
 * TEST_IMAGES_REQUIRED : optional, pick up test images from the same location as SDK_RESOURCE, if they are available
 * UPSTREAM_JOB_NAME : optional, use when SDK_RESOURCE=upstream
