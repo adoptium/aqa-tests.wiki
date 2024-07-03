@@ -23,10 +23,12 @@ This resulted in the following test jobs being triggered.  If those jobs were no
 
 Use the list found in this [plugins-list.txt file](https://github.com/eclipse-cbi/jiro/blob/master/instances/adoptium.temurin-compliance/target/jenkins/plugins-list.txt) as the set of plugins that are used by the AQAvit test pipeline code and ensure they are installed on the Jenkins server where you wish to run the AQA_Test_Pipeline and other test jobs.
 
-### Option A: Manually configure the AQA_Test_Pipeline job
-This job is defined in the buildenv/jenkins/aqaTestPipeline.groovy in the https://github.com/aqa-tests repo.  See the parameters that are used in this job [here](https://ci.adoptium.net/view/Test_grinder/job/AQA_Test_Pipeline/build?delay=0sec).
+### Option A: Manually configure the AQA_Test_Pipeline and Test_Job_Auto_Gen jobs
+The AQA_Test_Pipeline job is defined in the buildenv/jenkins/aqaTestPipeline.groovy in the https://github.com/aqa-tests repo.  See the parameters that are used in this job [here](https://ci.adoptium.net/view/Test_grinder/job/AQA_Test_Pipeline/build?delay=0sec).
 
-To manually add this job to your Jenkins server, first ensure you have installed the required set of plugins listed above.  
+The AQA_Test_Pipeline job calls Test_Job_Auto_Gen which is a DSL template.  The Test_Job_Auto_Gen job is defined in [buildenv/jenkins/testJobTemplate](https://github.com/adoptium/aqa-tests/blob/master/buildenv/jenkins/testJobTemplate).  
+
+To manually add these jobs to your Jenkins server, first ensure you have installed the required set of plugins listed above.  
 
 ### Option B: Import the AQA_Test_Pipeline job configuration file 
 Work in progress.  This section to be completed soon.
