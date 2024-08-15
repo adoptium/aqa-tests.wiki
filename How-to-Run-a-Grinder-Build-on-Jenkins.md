@@ -136,7 +136,7 @@ Provide parameters for which test material to build and which test targets to ru
 	
 <a name="testOptions"></a>
 #### Additional Test Options Parameters	
-* TEST_FLAG : optional. Set to JITAAS for testing JITAAS SDK
+* TEST_FLAG : optional. Only set for feature testing. (i.e.,  JITAAS, AOT, FIPS140_2, FIPS140_3_OpenJCEPlusFIPS, or FIPS140_3_OpenJCEPlusFIPS.FIPS140-3, etc)
 * EXTRA_OPTIONS : optional, set this to **append** additional JVM options to the test run
 <br>In general, JVM options can be directly used. Please try to use JVM options as it is. For example, `-Xaot:{jdk/incubator/vector/*Vector*Mask.lambda*anyTrue*}(traceFull,traceRelocatableDataCG,traceRelocatableDataDetailsCG,log=log.trc)` can be directly used for **openjdk tests**. However, for **system tests**, the special characters may need to be escaped in EXTRA_OPTIONS and JVM_OPTIONS.
                             <br>Example 1:<br>
