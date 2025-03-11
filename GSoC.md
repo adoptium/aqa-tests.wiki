@@ -7,7 +7,7 @@ This work was done within the aqa-test-tools repository.
 
 ### AQAvit Assessment and Prioritization (2023)
 
-This was a proposal that was not selected, the description of the work can be found in a wiki page in this repository.
+This was a proposal was submitted for the 2023 term, but the organization was not selected to participate.  The description of the proposed work can be found in a wiki page in this repository.
 - https://github.com/adoptium/aqa-tests/wiki/GSoC-2023-Term:-AQAvit-Assessment-and-Prioritization
 
 ### CommitHunter (2025)
