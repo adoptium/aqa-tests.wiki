@@ -158,14 +158,14 @@ Configuration Tips
 <details>
   <summary><strong>Section 4: Recording A Test</strong></summary>
 
-1. Start "Test case" and ensure in center of the screen 
+1. Start "Test case" and ensure in center of the screen
 2. Start Arctic "recorder" CLI
 ```sh
 java -jar build/jars/Arctic.jar -r
 ```
 3. Workbench window should now have been opened and sent to "background" behind your test case
 4. Move "Shade" to the side out of "Workbench"
-5. Tell Arctic CLI the group and test case name : test start mytests test1 
+5. Tell Arctic CLI the group and test case name : **test start mytests test1**
 5. Select test case window as focus
 6. Start recording : Ctrl-Alt-Z
 7. Interact with test case and take screen shots at appropriate check points... : Ctrl-Alt-X
@@ -176,9 +176,27 @@ java -jar build/jars/Arctic.jar -r
 </details>
 
 <details>
-  <summary><strong>Section 5: Playing Back A Test</strong></summary>
+  <summary><strong>Section 5: Playing Back A Test (non-RMI mode)</strong></summary>
 
-Useful Information About Playback
+1. Start "Test case" initial window and ensure in center of the screen
+2. Start Arctic "player" CLI
+```sh
+java -jar build/jars/Arctic.jar -p
+```
+3. Workbench window should now have been opened and sent to "background" behind your test case
+4. Tell Arctic CLI to start "playing" your group and test case : **test start mytests test1**
+5. Arctic will now interact in "real time" with the test case window using the recordings and verify the screenshots
+6. If all is successful Arctic CLI will output the following:
+```sh
+FINISHED: mytests:test1 with UNCONFIRMED
+```
+7. If some error/failure has occured a message like the following will appear:
+```sh
+FINISHED: mytests:test1 with ABORTED
+```
+In this situation you can debug the problem using the "sc review" command in the CLI, this will open the failed screen review window, pressing the ">>" icon repeatedly can be used to visually see what differs between the "current" image and the "recorded" image.
+8. Quit Arctic recorder CLI : "Quit"
+9. The failed playback images are saved to folder "failures/mytests/test1"
 
 </details>
 
