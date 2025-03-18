@@ -195,6 +195,7 @@ FINISHED: mytests:test1 with UNCONFIRMED
 FINISHED: mytests:test1 with ABORTED
 ```
 In this situation you can debug the problem using the "sc review" command in the CLI, this will open the failed screen review window, pressing the ">>" icon repeatedly can be used to visually see what differs between the "current" image and the "recorded" image.
+
 8. Quit Arctic recorder CLI : "Quit"
 9. The failed playback images are saved to folder "failures/mytests/test1"
 
