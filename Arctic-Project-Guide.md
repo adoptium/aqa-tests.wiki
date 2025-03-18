@@ -202,6 +202,32 @@ In this situation you can debug the problem using the "sc review" command in the
 </details>
 
 <details>
+  <summary><strong>Section 5: Playing Back A Test via Scripting or RMI mode</strong></summary>
+
+The Arctic CLI can be started in local RMI mode using local loopback RMI, this enables CLI commands to be posted via RMI to the CLI.
+
+To enable RMI local mode only:
+
+1. Edit player.properties:
+```sh
+arctic.common.cmd.rmi.enabled = local_only
+arctic.common.cmd.console.enabled = false  # NOTE: missing ".enabled" in default property name!
+arctic.player.confirmation.mode = false    # Test passes after successful playback without need for manual "confirmation"
+```
+
+Script to playback an example "mytests/test1":
+```sh
+# Start "mytests test1" initial window in default center of screen location..
+
+# Start "player" in background
+java -jar build/jars/Arctic.jar -p &
+
+
+```
+
+</details>
+
+<details>
   <summary><strong>Section 6: Troubleshooting Tips & Tricks</strong></summary>
 
 Troubleshooting Tips
