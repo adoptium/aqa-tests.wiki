@@ -158,7 +158,20 @@ Configuration Tips
 <details>
   <summary><strong>Section 4: Recording A Test</strong></summary>
 
-Useful Information About Recording
+1. Start "Test case" and ensure on center of the screen 
+2. Start Arctic "recorder" CLI
+```sh
+java -jar build/jars/Arctic.jar -r
+```
+3. Workbench window should now have been opened and sent to "background" behind your test case
+4. Move "Shade" to the side out of "Workbench"
+5. Tell Arctic CLI the group and test case name : test start mytests test1 
+5. Select test case window as focus
+6. Start recording : Ctrl-Alt-Z
+7. Interact with test case and take screen shots at appropriate check points... : Ctrl-Alt-X
+8. On completion of interaction, stop recording : Ctrl-Alt-Z
+9. Quit Arctic recorder CLI : "Quit"
+10. The recordings will be saved under: ../arctic_tests/default/<group_name>/<test_name>
 
 </details>
 
