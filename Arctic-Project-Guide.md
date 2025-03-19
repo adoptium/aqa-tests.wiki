@@ -212,7 +212,7 @@ If the additional bottom left checkboxes are enabled, you can view the "strict/f
 </details>
 
 <details>
-  <summary><strong>Section 5: Playing Back A Test via Scripting or RMI mode</strong></summary>
+  <summary><strong>Section 6: Playing Back A Test via Scripting or RMI mode</strong></summary>
 
 The Arctic CLI can be started in local RMI mode using local loopback RMI, this enables CLI commands to be posted via RMI to the CLI.
 
@@ -271,7 +271,7 @@ echo "Completed playback of ${testgroup}/${testcase} status: ${status}"
 </details>
 
 <details>
-  <summary><strong>Section 6: Troubleshooting Tips & Tricks</strong></summary>
+  <summary><strong>Section 7: Troubleshooting Tips & Tricks</strong></summary>
 
 Some useful tips:
 1. Debugging can be controlled by passing property "_-Darctic.logLevel=TRACE|DEBUG_" to the java process. Log output will then output to the Java process stdout/err.
