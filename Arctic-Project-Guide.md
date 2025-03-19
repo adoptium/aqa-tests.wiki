@@ -176,28 +176,35 @@ java -jar build/jars/Arctic.jar -r
 </details>
 
 <details>
-  <summary><strong>Section 5: Playing Back A Test (non-RMI mode)</strong></summary>
+  <summary><strong>Section 5: Playing Back A Test Manually (non-RMI mode)</strong></summary>
 
 1. Start "Test case" initial window and ensure in center of the screen
 2. Start Arctic "player" CLI
 ```sh
-java -jar build/jars/Arctic.jar -p
+java -Darctic.logLevel=TRACE -jar build/jars/Arctic.jar -p
 ```
 3. Workbench window should now have been opened and sent to "background" behind your test case
 4. Tell Arctic CLI to start "playing" your group and test case : **test start mytests test1**
 5. Arctic will now interact in "real time" with the test case window using the recordings and verify the screenshots
-6. If all is successful Arctic CLI will output the following:
+6. If all is successful Arctic CLI will output the following. "Unconfirmed" means no manual human check has been performed on the playback:
 ```sh
 FINISHED: mytests:test1 with UNCONFIRMED
 ```
-7. If some error/failure has occured a message like the following will appear:
+7. To manually confirm the test run, type command:
+```sh
+test finish mytests test1 true
+```
+8. If some error/failure/missmatch has occurred during playback message like the following will appear:
 ```sh
 FINISHED: mytests:test1 with ABORTED
 ```
 In this situation you can debug the problem using the "sc review" command in the CLI, this will open the failed screen review window, pressing the ">>" icon repeatedly can be used to visually see what differs between the "current" image and the "recorded" image.
+If the additional bottom left checkboxes are enabled, you can view the "strict/fuzzy/cluster" difference images which will show the areas that fail the "strict/fuzzy/cluster" comparison, the top row checkboxes can also be enabled to show "strict/fuzzy/cluster" "hints":
 
-8. Quit Arctic recorder CLI : "Quit"
-9. The failed playback images are saved to folder "failures/mytests/test1"
+![Screenshot 2025-03-19 at 10 00 52](https://github.com/user-attachments/assets/4c40dfa5-b8b3-4663-ab51-f323e7394bc8)
+
+9. Quit Arctic recorder CLI : "Quit"
+10. The failed playback images are saved to folder "failures/mytests/test1"
 
 </details>
 
@@ -215,14 +222,47 @@ arctic.common.cmd.console.enabled = false  # NOTE: missing ".enabled" in default
 arctic.player.confirmation.mode = false    # Test passes after successful playback without need for manual "confirmation"
 ```
 
-Script to playback an example "mytests/test1":
+2. Script to playback an example "mytests/test1":
 ```sh
-# Start "mytests test1" initial window in default center of screen location..
+testgroup="mytests"
+testcase="test1"
 
-# Start "player" in background
-java -jar build/jars/Arctic.jar -p &
+echo "Starting player in background with RMI..."
+java -Darctic.logLevel=TRACE -jar build/jars/Arctic.jar -p &
+rc=$?
+if [[ $rc -ne 0 ]]; then
+   echo "Unable to start Arctic player, rc=$rc"
+   exit $rc
+fi
 
+# Allow 3 seconds for RMI server to start...
+sleep 3
 
+java -jar build/jars/Arctic.jar -c test start "${testgroup}" "${testcase}"
+rc=$?
+if [[ $rc -ne 0 ]]; then
+   echo "Unable to start playback for testcase ${testgroup}/${testcase}, rc=$rc"
+   exit $rc
+fi
+
+sleep 3
+result=$(java -jar build/jars/Arctic.jar -c test list ${testgroup}/${testcase})
+rc=$?
+status=$(echo $result | tr -s ' ' | cut -d' ' -f2)
+echo "==>" $status
+while [[ $rc -eq 0 ]] && { [[ "$status" == "RUNNING" ]] || [[ "$status" == "STARTING" ]]; };
+do
+  sleep 3
+  result=$(java -jar build/jars/Arctic.jar -c test list ${testgroup}/${testcase})
+  rc=$?
+  status=$(echo $result | tr -s ' ' | cut -d' ' -f2)
+  echo "==>" $status
+done
+
+echo "Terminating Arctic CLI..."
+java -jar build/jars/Arctic.jar -c terminate
+
+echo "Completed playback of ${testgroup}/${testcase} status: ${status}"
 ```
 
 </details>
@@ -230,7 +270,11 @@ java -jar build/jars/Arctic.jar -p &
 <details>
   <summary><strong>Section 6: Troubleshooting Tips & Tricks</strong></summary>
 
-Troubleshooting Tips
+Some useful tips:
+1. Debugging can be controlled by passing property "_-Darctic.logLevel=TRACE|DEBUG_" to the java process. Log output will then output to the Java process stdout/err.
+2. Make sure recording and playback processes are using the same version of Java, otherwise image encoding may differ
+3. Display settings need to match between recording and playback, eg.screen size and OS visual enhancements, for example:
+  - On MacOS, disable "True Tone"
 
 </details>
 
