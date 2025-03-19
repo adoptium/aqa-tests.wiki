@@ -151,7 +151,10 @@ You have successfully cloned the repository, installed the Temurin JDK 17, set u
 <details>
   <summary><strong>Section 3: Configuration</strong></summary>
 
-Configuration Tips
+In order to successfully "Record" and "Playback", on some platforms require OS Permission settings to enable screen capture and mouse interaction:
+* MacOS:
+  - System Settings -> Privacy and Security -> Accessibility : 
+    - Add both "Terminal" and "Java" (selecting your jdk Contents/Home/bin/java). Then restart your machine.
 
 </details>
 
