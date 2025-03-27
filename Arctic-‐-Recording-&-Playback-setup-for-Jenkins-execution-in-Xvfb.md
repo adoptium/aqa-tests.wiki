@@ -11,6 +11,11 @@ The following guides how to setup a VM environment for performing Arctic recordi
   * xterm
 
 * Required System setup:
+  * Ensure LC env is POSIX to give same character encodings:
+```sh
+export LC_ALL=POSIX
+```
+
   * Available "System" Fonts must be identical to the Playback environment. OpenJDK will load the System Physical Fonts for "rendering" which must be identical for Arctic pixel comparison to succeed
     * Typically the JVM loads the System TrueType fonts from /usr/share/fonts/truetype, although also they can be loaded from /usr/share/fonts generally
     * Use this command to compare System fonts installed on record vs playback nodes: fc-list
@@ -46,4 +51,32 @@ sed -i 's/ResizeFont .*$/ResizeFont    "-*-terminusv-bold-*-condensed-*-12-*-*-*
 Steps:
 1. Open a VNC viewer against the x11vnc rfbport
 2. Run an Arctic recording as per guide: https://github.com/adoptium/aqa-tests/wiki/Arctic-Project-Guide#making-an-arctic-recording
+
+## Playback via Jenkins automation
+
+1. Copy Arctic recording to job
+2. Setup job environment (before starting Xvfb session):
+  * LC locale
+```sh
+export LC_ALL=POSIX
+```
+  * Identical JDK to recording, download same JDK as recording and setup:
+```sh
+export PATH=<JDK>/bin:$PATH
+export JAVA_HOME=<JDK>
+```
+  * TWM must be same as recording:
+```sh
+cp /etc/X11/twm/system.twmrc $HOME/.twmrc
+echo 'RightTitleButton "xlogo11" = f.delete' >> $HOME/.twmrc
+echo 'Button3 = : root : f.menu "windowops"' >> $HOME/.twmrc
+echo 'RandomPlacement'                       >> $HOME/.twmrc
+# Ensure fonts match recording vs playback
+sed -i 's/MenuFont.*$/MenuFont    "-*-terminusv-bold-*-condensed-*-12-*-*-*-*-*-*-*"/g' $HOME/.twmrc
+sed -i 's/TitleFont .*$/TitleFont   "-*-terminusv-bold-*-condensed-*-12-*-*-*-*-*-*-*"/g' $HOME/.twmrc
+sed -i 's/IconFont .*$/IconFont    "-*-terminusv-bold-*-condensed-*-12-*-*-*-*-*-*-*"/g' $HOME/.twmrc
+sed -i 's/ResizeFont .*$/ResizeFont    "-*-terminusv-bold-*-condensed-*-12-*-*-*-*-*-*-*"/g' $HOME/.twmrc
+```
+3. Start the Xvfb session (aqa-test jobs do this by default resolution 1024x768x24)
+4. Run an automated Arctic playback for the recording as per guide: https://github.com/adoptium/aqa-tests/wiki/Arctic-Project-Guide#automated-arctic-playback
 
