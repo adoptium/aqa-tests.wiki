@@ -216,6 +216,8 @@ If the additional bottom left checkboxes are enabled, you can view the "strict/f
 <details>
   <summary><strong>Section 6: Playing Back A Test via Scripting or RMI mode</strong></summary>
 
+## Automated Arctic Playback
+
 The Arctic CLI can be started in local RMI mode using local loopback RMI, this enables CLI commands to be posted via RMI to the CLI.
 
 To enable RMI local mode only:
