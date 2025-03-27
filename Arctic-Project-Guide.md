@@ -161,6 +161,8 @@ In order to successfully "Record" and "Playback", on some platforms require OS P
 <details>
   <summary><strong>Section 4: Recording A Test</strong></summary>
 
+## Making an Arctic recording
+
 1. Start "Test case" and ensure in center of the screen
 2. Start Arctic "recorder" CLI
 ```sh
