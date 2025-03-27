@@ -10,6 +10,10 @@ The following guides how to setup a VM environment for performing Arctic recordi
   * twm
   * xterm
 
+* Required System setup:
+  * Available "System" Fonts must be identical to the Playback environment. OpenJDK will load the System Physical Fonts for "rendering" which must be identical for Arctic pixel comparison to succeed
+  * Typically the JVM loads the System TrueType fonts from /usr/share/fonts/truetype, although also they can be loaded from /usr/share/fonts generally
+
 * Xvfb process:
   * Xvfb :\<NN\> -screen 0 1024x768x24 -nolisten tcp
 
