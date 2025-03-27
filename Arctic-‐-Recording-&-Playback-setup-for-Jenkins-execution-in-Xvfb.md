@@ -40,4 +40,5 @@ sed -i 's/ResizeFont .*$/ResizeFont    "-*-terminusv-bold-*-condensed-*-12-*-*-*
 
 Steps:
 1. Open a VNC viewer against the x11vnc rfbport
-2. Run an Arctic recording as per guide:
+2. Run an Arctic recording as per guide: https://github.com/adoptium/aqa-tests/wiki/Arctic-Project-Guide#making-an-arctic-recording
+
