@@ -35,10 +35,10 @@ echo 'RightTitleButton "xlogo11" = f.delete' >> $HOME/.twmrc
 echo 'Button3 = : root : f.menu "windowops"' >> $HOME/.twmrc
 echo 'RandomPlacement'                       >> $HOME/.twmrc
 # Ensure fonts match recording vs playback
-sed -i 's/MenuFont.*$/MenuFont    "-*-terminusv-bold-*-condensed-*-12-*-*-*-*-*-*-*"/g' $HOME/.twmrc
-sed -i 's/TitleFont .*$/TitleFont   "-*-terminusv-bold-*-condensed-*-12-*-*-*-*-*-*-*"/g' $HOME/.twmrc
-sed -i 's/IconFont .*$/IconFont    "-*-terminusv-bold-*-condensed-*-12-*-*-*-*-*-*-*"/g' $HOME/.twmrc
-sed -i 's/ResizeFont .*$/ResizeFont    "-*-terminusv-bold-*-condensed-*-12-*-*-*-*-*-*-*"/g' $HOME/.twmrc
+sed -i 's/MenuFont.*$/MenuFont    "-misc-fixed-bold-r-normal--15-140-75-75-c-90-iso8859-1"/g' $HOME/.twmrc
+sed -i 's/TitleFont .*$/TitleFont   "-misc-fixed-bold-r-normal--15-140-75-75-c-90-iso8859-1"/g' $HOME/.twmrc
+sed -i 's/IconFont .*$/IconFont    "-misc-fixed-bold-r-normal--15-140-75-75-c-90-iso8859-1"/g' $HOME/.twmrc
+sed -i 's/ResizeFont .*$/ResizeFont    "-misc-fixed-bold-r-normal--15-140-75-75-c-90-iso8859-1"/g' $HOME/.twmrc
 ```
 
 * Start TWM and a xterm in Xvfb session:
