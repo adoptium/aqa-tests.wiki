@@ -168,15 +168,23 @@ In order to successfully "Record" and "Playback", on some platforms require OS P
 ```sh
 java -jar build/jars/Arctic.jar -r
 ```
-3. Workbench window should now have been opened and sent to "background" behind your test case
-4. Move "Shade" to the side out of "Workbench"
-5. Tell Arctic CLI the group and test case name : **test start mytests test1**
-5. Select test case window as focus
-6. Start recording : Ctrl-Alt-Z
-7. Interact with test case and take screen shots at appropriate check points... : Ctrl-Alt-X
-8. On completion of interaction, stop recording : Ctrl-Alt-Z
-9. Quit Arctic recorder CLI : "Quit"
-10. The recordings will be saved under: ../arctic_tests/default/<group_name>/<test_name>
+3. The first time this is run it will just generate the "recording.properties" file, edit this to adjust these recommended values:
+```sh
+arctic.recorder.pre.init.timings.startDelayMs = 500
+arctic.recorder.pre.init.timings.scDelayMs = 500
+arctic.recorder.pre.firstSc.delay = 500
+```
+then re-run to actually start recording
+
+4. Workbench window should now have been opened and sent to "background" behind your test case
+5. Move "Shade" to the side out of "Workbench"
+6. Tell Arctic CLI the group and test case name : **test start mytests test1**
+7. Select test case window as focus
+8. Start recording : Ctrl-Alt-Z
+9. Interact with test case and take screen shots at appropriate check points... : Ctrl-Alt-X
+10. On completion of interaction, stop recording : Ctrl-Alt-Z
+11. Quit Arctic recorder CLI : "Quit"
+12. The recordings will be saved under: ../arctic_tests/default/<group_name>/<test_name>
 
 </details>
 
@@ -188,18 +196,26 @@ java -jar build/jars/Arctic.jar -r
 ```sh
 java -Darctic.logLevel=TRACE -jar build/jars/Arctic.jar -p
 ```
-3. Workbench window should now have been opened and sent to "background" behind your test case
-4. Tell Arctic CLI to start "playing" your group and test case : **test start mytests test1**
-5. Arctic will now interact in "real time" with the test case window using the recordings and verify the screenshots
-6. If all is successful Arctic CLI will output the following. "Unconfirmed" means no manual human check has been performed on the playback:
+3. The first time this is run it will just generate the "player.properties" file, edit this to adjust these recommended values:
+```sh
+arctic.player.backend.sc.pixel.confidence.min = 0.85
+arctic.player.pre.firstTestDelay.wait = 500
+arctic.player.pre.scValidator.wait.focus = 500
+```
+then re-run to actually start playback
+
+4. Workbench window should now have been opened and sent to "background" behind your test case
+5. Tell Arctic CLI to start "playing" your group and test case : **test start mytests test1**
+6. Arctic will now interact in "real time" with the test case window using the recordings and verify the screenshots
+7. If all is successful Arctic CLI will output the following. "Unconfirmed" means no manual human check has been performed on the playback:
 ```sh
 FINISHED: mytests:test1 with UNCONFIRMED
 ```
-7. To manually confirm the test run, type command:
+8. To manually confirm the test run, type command:
 ```sh
 test finish mytests test1 true
 ```
-8. If some error/failure/missmatch has occurred during playback message like the following will appear:
+9. If some error/failure/missmatch has occurred during playback message like the following will appear:
 ```sh
 FINISHED: mytests:test1 with ABORTED
 ```
@@ -208,8 +224,8 @@ If the additional bottom left checkboxes are enabled, you can view the "strict/f
 
 ![Screenshot 2025-03-19 at 10 00 52](https://github.com/user-attachments/assets/4c40dfa5-b8b3-4663-ab51-f323e7394bc8)
 
-9. Quit Arctic recorder CLI : "Quit"
-10. The failed playback images are saved to folder "failures/mytests/test1"
+10. Quit Arctic recorder CLI : "Quit"
+11. The failed playback images are saved to folder "failures/mytests/test1"
 
 </details>
 
