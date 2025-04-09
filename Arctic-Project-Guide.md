@@ -163,7 +163,7 @@ In order to successfully "Record" and "Playback", on some platforms require OS P
 
 ## Making an Arctic recording
 
-1. Start "Test case" and ensure in center of the screen. Note: If you are running tests using the JTharness on Windows, that you can ensure repeatable ordered test execution for multi-tests by specifying the JVM system property -Dmultitest.testcaseOrder=sorted
+1. Start "Test case" and ensure in center of the screen. **Note:** _If you are running tests using the JTharness on Windows, that you can ensure repeatable ordered test execution for multi-tests by specifying the JVM system property -Dmultitest.testcaseOrder=sorted_
 2. Start Arctic "recorder" CLI
 ```sh
 java -jar build/jars/Arctic.jar -r
