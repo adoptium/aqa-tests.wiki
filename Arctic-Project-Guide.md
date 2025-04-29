@@ -245,6 +245,10 @@ arctic.common.cmd.console.enabled = false  # NOTE: missing ".enabled" in default
 arctic.player.confirmation.mode = false    # Test passes after successful playback without need for manual "confirmation"
 ```
 
+**arctic.player.confirmation.mode** must be "false" if no async confirmation detection is being performed, ie.Arctic post-processing will commence after the playback has completed with status being "UNCONFIRMED".
+
+**arctic.player.confirmation.mode** must be "true" if async confirmation detection is being performed, eg.via a test harness "observer" which sends a "test finish" command. Arctic processing will remain "RUNNING"/"STARTING" until async observer confirmation has been received, after which the status will become "CONFIRMED" and post-processing then completes.
+
 2. Script to playback an example "mytests/test1":
 ```sh
 testgroup="mytests"
