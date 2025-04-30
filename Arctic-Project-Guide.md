@@ -306,6 +306,7 @@ Some useful tips:
 2. Make sure recording and playback processes are using the same version of Java, otherwise image encoding may differ
 3. Display settings need to match between recording and playback, eg.screen size and OS visual enhancements, for example:
   - On MacOS, disable "True Tone"
+4. VNC session "mouse pointer" can cause failures due to mouse artifact in the recording, seems intermittent, just re-record when it happens.
 
 </details>
 
