@@ -114,6 +114,7 @@ sed -i 's/IconForeground.*$/IconForeground "gray85"/g' $HOME/.twmrc
 sed -i 's/IconBorderColor.*$/IconBorderColor "gray85"/g' $HOME/.twmrc
 sed -i 's/IconManagerBackground.*$/IconManagerBackground "rgb:2\/a\/9"/g' $HOME/.twmrc
 sed -i 's/IconManagerForeground.*$/IconManagerForeground "gray85"/g' $HOME/.twmrc
+```
 3. Start the Xvfb session (aqa-test jobs do this by default resolution 1024x768x24)
 4. Run an automated Arctic playback for the recording as per guide: https://github.com/adoptium/aqa-tests/wiki/Arctic-Project-Guide#automated-arctic-playback
 
