@@ -170,6 +170,7 @@ java -jar build/jars/Arctic.jar -r
 ```
 3. The first time this is run it will just generate the "recording.properties" file, edit this to adjust these recommended values:
 ```sh
+arctic.common.repository.json.path = ./arctic_tests
 arctic.recorder.pre.init.timings.startDelayMs = 500
 arctic.recorder.pre.init.timings.scDelayMs = 500
 arctic.recorder.pre.firstSc.delay = 500
@@ -184,7 +185,7 @@ then re-run to actually start recording
 9. Interact with test case and take screen shots at appropriate check points... : Ctrl-Alt-X
 10. On completion of interaction, stop recording : Ctrl-Alt-Z
 11. Quit Arctic recorder CLI : "Quit"
-12. The recordings will be saved under: ../arctic_tests/default/<group_name>/<test_name>
+12. The recordings will be saved under: ./arctic_tests/default/<group_name>/<test_name>
 
 </details>
 
@@ -244,6 +245,7 @@ To enable RMI local mode only:
 
 1. Edit player.properties:
 ```sh
+arctic.common.repository.json.path = ./arctic_tests
 arctic.common.cmd.rmi.enabled = local_only
 arctic.common.cmd.console.enabled = false  # NOTE: missing ".enabled" in default property name!
 arctic.player.confirmation.mode = false    # Test passes after successful playback without need for manual "confirmation"
