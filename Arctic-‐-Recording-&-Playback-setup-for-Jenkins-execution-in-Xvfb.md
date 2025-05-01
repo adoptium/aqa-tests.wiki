@@ -21,6 +21,7 @@ export LC_ALL=POSIX
     * Use this command to compare System fonts installed on record vs playback nodes: fc-list
 
 * Xvfb process:
+  * Choose a suitable X11 display number "NN"
   * Xvfb :\<NN\> -screen 0 1024x768x24 -nolisten tcp
 
 * x11vnc process to expose Xvfb session for recording interaction:
