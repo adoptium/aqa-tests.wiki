@@ -35,12 +35,30 @@ cp /etc/X11/twm/system.twmrc $HOME/.twmrc
 echo 'RightTitleButton "xlogo11" = f.delete' >> $HOME/.twmrc
 echo 'Button3 = : root : f.menu "windowops"' >> $HOME/.twmrc
 echo 'RandomPlacement'                       >> $HOME/.twmrc
+
 # Ensure fonts match recording vs playback
 sed -i 's/MenuFont.*$/MenuFont    "-misc-fixed-bold-r-normal--15-140-75-75-c-90-iso8859-1"/g' $HOME/.twmrc
 sed -i 's/TitleFont .*$/TitleFont   "-misc-fixed-bold-r-normal--15-140-75-75-c-90-iso8859-1"/g' $HOME/.twmrc
 sed -i 's/IconFont .*$/IconFont    "-misc-fixed-bold-r-normal--15-140-75-75-c-90-iso8859-1"/g' $HOME/.twmrc
 sed -i 's/ResizeFont .*$/ResizeFont    "-misc-fixed-bold-r-normal--15-140-75-75-c-90-iso8859-1"/g' $HOME/.twmrc
 sed -i 's/IconManagerFont .*$/IconManagerFont    "-misc-fixed-bold-r-normal--15-140-75-75-c-90-iso8859-1"/g' $HOME/.twmrc
+
+# Ensure consistent colors
+sed -i 's/BorderColor.*$/BorderColor "slategrey"/g' $HOME/.twmrc
+sed -i 's/DefaultBackground.*$/DefaultBackground "rgb:2/a/9"/g' $HOME/.twmrc
+sed -i 's/DefaultForeground.*$/DefaultForeground "gray85"/g' $HOME/.twmrc
+sed -i 's/TitleBackground.*$/TitleBackground "rgb:2/a/9"/g' $HOME/.twmrc
+sed -i 's/TitleForeground.*$/TitleForeground "gray85"/g' $HOME/.twmrc
+sed -i 's/MenuBackground.*$/MenuBackground "rgb:2/a/9"/g' $HOME/.twmrc
+sed -i 's/MenuForeground.*$/MenuForeground "gray85"/g' $HOME/.twmrc
+sed -i 's/MenuBorderColor.*$/MenuBorderColor "slategrey"/g' $HOME/.twmrc
+sed -i 's/MenuTitleBackground.*$/MenuTitleBackground "gray70"/g' $HOME/.twmrc
+sed -i 's/MenuTitleForeground.*$/MenuTitleForeground "rgb:2/a/9"/g' $HOME/.twmrc
+sed -i 's/IconBackground.*$/IconBackground "rgb:2/a/9"/g' $HOME/.twmrc
+sed -i 's/IconForeground.*$/IconForeground "gray85"/g' $HOME/.twmrc
+sed -i 's/IconBorderColor.*$/IconBorderColor "gray85"/g' $HOME/.twmrc
+sed -i 's/IconManagerBackground.*$/IconManagerBackground "rgb:2/a/9"/g' $HOME/.twmrc
+sed -i 's/IconManagerForeground.*$/IconManagerForeground "gray85"/g' $HOME/.twmrc
 ```
 
 * Start TWM and a xterm in Xvfb session:
