@@ -22,12 +22,12 @@ export LC_ALL=POSIX
 
 * Xvfb process:
   * Choose a suitable X11 display number "NN"
-  * Xvfb :\<NN\> -screen 0 1024x768x24 -nolisten tcp
+  * Xvfb :\<NN\> -screen 0 1024x768x24 -nolisten tcp &
 
 * x11vnc process to expose Xvfb session for recording interaction:
   * x11vnc -storepasswd
     * To store passwd in $HOME/.vnc/passwd
-  * x11vnc -xkb -noxrecord -display :\<NN\> -rfbauth $HOME/.vnc/passwd -rfbport 59\<NN\>
+  * x11vnc -xkb -noxrecord -display :\<NN\> -rfbauth $HOME/.vnc/passwd -rfbport 59\<NN\> &
 
 * TWM must be setup to be compatible for running Arctic workbench and with Fonts available on both Recording & Playback environments:
 ```sh
