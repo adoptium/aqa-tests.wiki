@@ -187,10 +187,10 @@ then re-run to actually start recording
 4. Workbench window should now have been opened and sent to "background" behind your test case
 5. Move "Shade" to the side out of "Workbench"
 6. Tell Arctic CLI the group and test case name : **test start mytests test1**
-7. Select test case window as focus
-8. Start recording : Ctrl-Alt-Z
-9. Interact with test case and take screen shots at appropriate check points... : Ctrl-Alt-X
-10. On completion of interaction, stop recording : Ctrl-Alt-Z
+7. Select Arctic "workbench" window as focus
+8. Start recording : \<Modifiers\>-Z
+9. Interact with test case and take screen shots at appropriate check points... : \<Modifiers\>-X
+10. On completion of interaction, stop recording : \<Modifiers\>-Z
 11. Quit Arctic recorder CLI : "Quit"
 12. The recordings will be saved under: ./arctic_tests/default/<group_name>/<test_name>
 
