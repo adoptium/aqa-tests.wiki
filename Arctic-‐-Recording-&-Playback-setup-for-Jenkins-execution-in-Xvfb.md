@@ -69,6 +69,9 @@ sed -i 's/IconManagerForeground.*$/IconManagerForeground "gray85"/g' $HOME/.twmr
 ## Making an Arctic Recording
 
 1. Open a VNC viewer against the x11vnc rfbport
+  - If the Xvfb/X11vnc server is remote, start a ssh tunnel from your local machine where you are running the VNC viewer, eg:
+    - ssh -L 59NN:localhost:59NN user@host
+    - Open VNCViewer against localhost:59NN 
 2. Run an Arctic recording as per guide: https://github.com/adoptium/aqa-tests/wiki/Arctic-Project-Guide#making-an-arctic-recording
 
 ## Playback via Jenkins automation
