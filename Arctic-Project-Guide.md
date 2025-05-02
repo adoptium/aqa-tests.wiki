@@ -175,6 +175,12 @@ arctic.recorder.pre.init.timings.startDelayMs = 500
 arctic.recorder.pre.init.timings.scDelayMs = 500
 arctic.recorder.pre.firstSc.delay = 500
 ```
+
+NOTE: If running from a Mac, you will probably need to change the Arctic "modifier" keys to avoid clash with Mac's suspend process cmd, eg.change to "Ctrl-Shift" (keys ref: https://github.com/kwhat/jnativehook/blob/2.2/src/main/java/com/github/kwhat/jnativehook/keyboard/NativeKeyEvent.java):
+```sh
+arctic.recorder.control.jnh.modifiers = 29, 42
+```
+
 then re-run to actually start recording
 
 4. Workbench window should now have been opened and sent to "background" behind your test case
