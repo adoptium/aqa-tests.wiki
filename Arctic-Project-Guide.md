@@ -178,6 +178,7 @@ arctic.recorder.pre.firstSc.delay = 500
 
 NOTE: If running from a Mac, you will probably need to change the Arctic "modifier" keys to avoid clash with Mac's suspend process cmd, eg.change to "Ctrl-Shift" (keys ref: https://github.com/kwhat/jnativehook/blob/2.2/src/main/java/com/github/kwhat/jnativehook/keyboard/NativeKeyEvent.java):
 ```sh
+# Ctrl-Shift
 arctic.recorder.control.jnh.modifiers = 29, 42
 ```
 
