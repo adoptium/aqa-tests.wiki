@@ -71,8 +71,8 @@ sed -i 's/IconManagerForeground.*$/IconManagerForeground "gray85"/g' $HOME/.twmr
   - If the Xvfb/X11vnc server is remote, start a ssh tunnel from your local machine where you are running the VNC viewer, eg:
     - ssh -L 59NN:localhost:59NN user@host
     - Open VNCViewer against localhost:59NN
-2. It is essential that the JDK version used for "recording" and "playback" is the same, to ensure image(png) encoding is the same, eg:
-  - Use [jdk-17.0.15+6](https://github.com/adoptium/temurin17-binaries/releases/tag/jdk-17.0.15%2B6)
+2. Try and use the same JDK version used for "recording" and "playback" to avoid any possible Arctic differences  by JDK version:
+  - Eg. use [jdk-21.0.7+6](https://github.com/adoptium/temurin21-binaries/releases/tag/jdk-21.0.7%2B6)
 2. Run an Arctic recording as per guide: https://github.com/adoptium/aqa-tests/wiki/Arctic-Project-Guide#making-an-arctic-recording
 
 ## Playback via Jenkins automation
