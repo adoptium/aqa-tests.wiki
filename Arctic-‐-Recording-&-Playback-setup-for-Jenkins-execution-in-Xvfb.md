@@ -64,7 +64,6 @@ sed -i 's/IconManagerForeground.*$/IconManagerForeground "gray85"/g' $HOME/.twmr
 * Start TWM and a xterm in Xvfb session:
   * export DISPLAY=:NN
   * twm &
-  * xterm &
 
 ## Making an Arctic Recording
 
