@@ -8,7 +8,6 @@ The following guides how to setup a VM environment for performing Arctic recordi
   * Xvfb
   * x11vnc
   * twm
-  * xterm
 
 * Required System setup:
   * Ensure LC env is POSIX to give same character encodings:
@@ -61,7 +60,7 @@ sed -i 's/IconManagerBackground.*$/IconManagerBackground "rgb:2\/a\/9"/g' $HOME/
 sed -i 's/IconManagerForeground.*$/IconManagerForeground "gray85"/g' $HOME/.twmrc
 ```
 
-* Start TWM and a xterm in Xvfb session:
+* Start TWM in Xvfb session:
   * export DISPLAY=:NN
   * twm &
 
