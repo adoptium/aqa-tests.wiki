@@ -206,6 +206,7 @@ java -Darctic.logLevel=TRACE -jar build/jars/Arctic.jar -p
 ```
 3. The first time this is run it will just generate the "player.properties" file, edit this to adjust these recommended values:
 ```sh
+arctic.common.repository.json.path = ./arctic_tests
 # Some slower systems need lower strict pixel confidence
 arctic.player.backend.sc.pixel.confidence.min = 0.5
 # Fuzzy check RGB component tolerance needs relaxing slightly to be reliable
