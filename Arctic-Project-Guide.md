@@ -317,6 +317,7 @@ Some useful tips:
 3. Display settings need to match between recording and playback, eg.screen size and OS visual enhancements, for example:
   - On MacOS, disable "True Tone"
 4. VNC session "mouse pointer" can cause failures due to mouse artifact in the recording, seems intermittent, just re-record when it happens.
+5. On "Linux" intermittent X11 AWT "hangs" are seen during playback when "re-size" window operations are recorded, ie.right-click on resize title bar icon & drag operations. So avoid re-sizing windows on Linux recordings, try and use original window size.
 
 </details>
 
