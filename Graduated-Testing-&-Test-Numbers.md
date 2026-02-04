@@ -14,7 +14,7 @@ The numbers vary slightly depending on the jdk version and platforms, but for th
 ## Test Numbers 
 | Test group   | # of sanity targets     | # of sanity test cases  | # of extended targets   | # of extended test cases | # of special targets | # of special test cases | Platforms | Notes  |
 |----------------|----------------|-----------|------------------------------|----------------|---------- |----|----|----|
-|openjdk| 8 | ~1860 | 42 | ~10515 | | | all | jdk_custom and langtools_custom targets allow for running individual test classes | 
+|openjdk| 33 | ~12721 | 42 | ~10515 | | | all | jdk_custom and langtools_custom targets allow for running individual test classes | 
 |system| 89 | 4454 (bare number) / ~20,000 (with variants) | 27| 482 (bare number) / ~5000 (with variants) | 366 | | all |total: 4936 (bare number)/ 25,040 (with variants) / 31,727,361 (variants with repetitions), extended: 11 targets all jdk impls, 16 are openj9 specific | 
 |external|5| ~25,000 | 12 | ~60,000   | 4 | ~40,000| all docker archs x OSs we produce (with exception of windows) | sanity targets are microprofile tcks (which are actually being run nightly), extended are functional suites from applications, special are the functional and system test groups containerized  | 
 |perf| 8 |  | 25 | | 48 | | all | microbenches are in special.perf  | 
