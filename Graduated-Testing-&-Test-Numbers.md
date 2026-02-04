@@ -9,18 +9,18 @@ The numbers vary slightly depending on the jdk version and platforms, but for th
 
 **extended = weekly** (Triggered via Jenkins schedule/cron to utilize machine farm during quiet periods on the weekend) <br/>
 
-**sanity + extended = per release** (sanity triggered automatically, extended triggered manually at present, eventually to be triggered by release pipelines when we have sufficient machine resources) <br/>  
+**sanity.openjdk + extended.openjdk + sanity.system + extended.system + sanity.perf + extended.perf + sanity.functional + extended.functional + special.function = 9 top-level AQAvit targets are run per release, plus sanity.jck + extended.jck + special.jck + dev.jck** <br/>  
 
 ## Test Numbers 
-| Test group   | # of sanity targets     | # of sanity test cases  | # of extended targets   | # of extended test cases | # of special targets | # of special test cases | Platforms | Notes  |
-|----------------|----------------|-----------|------------------------------|----------------|---------- |----|----|----|
-|openjdk| 33 | ~12721 | 42 | ~10515 | | | all | jdk_custom and langtools_custom targets allow for running individual test classes | 
-|system| 89 | 4454 (bare number) / ~20,000 (with variants) | 27| 482 (bare number) / ~5000 (with variants) | 366 | | all |total: 4936 (bare number)/ 25,040 (with variants) / 31,727,361 (variants with repetitions), extended: 11 targets all jdk impls, 16 are openj9 specific | 
-|external|5| ~25,000 | 12 | ~60,000   | 4 | ~40,000| all docker archs x OSs we produce (with exception of windows) | sanity targets are microprofile tcks (which are actually being run nightly), extended are functional suites from applications, special are the functional and system test groups containerized  | 
-|perf| 8 |  | 25 | | 48 | | all | microbenches are in special.perf  | 
-|functional| 301 | ~25,000 | 364 | ~3250 | 371 | | all |not enabled in automated runs at AdoptOpenJDK, used only in Grinders for now (running nightly at openj9)| 
+| Test group   | # of sanity targets     | # of sanity test cases  | # of extended targets   | # of extended test cases | # of special targets | # of special test cases | Platforms | Notes  | Estimate of testcase iterations per platform run during release |
+|----------------|----------------|-----------|------------------------------|----------------|---------- |----|----|----| --- |
+|openjdk| 33 | ~12721 | 42 | ~10515 | | | all | jdk_custom and langtools_custom targets allow for running individual test classes | ~23,236 |
+|system| 89 | 4454 (bare number) / ~20,000 (with variants) | 27| 482 (bare number) / ~5040 (with variants) | 366 | | all |total: 4936 (bare number)/ 25,040 (with variants) / 31,727,361 (variants with repetitions), extended: 11 targets all jdk impls, 16 are openj9 specific | ~25,040  (~32,000,000 as part of repetitive stress testing) |
+|perf| 8 |  | 25 | | 48 | | all | microbenches are in special.perf  | 33 benchmarks (each repeated multiple times per run) |
+|functional| 301 | ~25,000 | 364 | ~3250 | 452 | | all |not enabled in automated runs at AdoptOpenJDK, used only in Grinders for now (running nightly at openj9)|  |
+|jck |  |  | | | | | | ~150,000 testcases (varies per JDK version, all are run as part of release testing) | |
+|external (not included in release testing)|5| ~25,000 | 12 | ~60,000   | 4 | ~40,000| all docker archs x OSs we produce (with exception of windows) | sanity targets are microprofile tcks (which are actually being run nightly), extended are functional suites from applications, special are the functional and system test groups containerized  |  |
 
-This wiki does not include the compliance test numbers in the listing (~70,000-120,000 tests per release, varies by jdk version). 
 
 ## Details on Test Sub-groups
 ### openjdk test group
