@@ -17,10 +17,11 @@ The numbers vary slightly depending on the jdk version and platforms, but for th
 |openjdk| 33 | ~12721 | 42 | ~10515 | | | all | jdk_custom and langtools_custom targets allow for running individual test classes | ~23,236 |
 |system| 89 | 4454 (bare number) / ~20,000 (with variants) | 27| 482 (bare number) / ~5040 (with variants) | 366 | | all |total: 4936 (bare number)/ 25,040 (with variants) / 31,727,361 (variants with repetitions), extended: 11 targets all jdk impls, 16 are openj9 specific | ~25,040  (~32,000,000 as part of repetitive stress testing) |
 |perf| 8 |  | 25 | | 48 | | all | microbenches are in special.perf  | 33 benchmarks (each repeated multiple times per run) |
-|functional| 301 | ~25,000 | 364 | ~3250 | 452 | | all |not enabled in automated runs at AdoptOpenJDK, used only in Grinders for now (running nightly at openj9)|  |
-|jck |  |  | | | | | | ~150,000 testcases (varies per JDK version, all are run as part of release testing) | |
-|external (not included in release testing)|5| ~25,000 | 12 | ~60,000   | 4 | ~40,000| all docker archs x OSs we produce (with exception of windows) | sanity targets are microprofile tcks (which are actually being run nightly), extended are functional suites from applications, special are the functional and system test groups containerized  |  |
-
+|functional| 14 / 301 | ~25,000 | 16 / 364 | ~3250 | 452 | | all | less targets directed at hotspot impl | ~28,000 |
+|jck |  |  | | | | | | ~150,000 testcases (varies per JDK version, all are run as part of release testing) | ~150,000|
+|external (not included in release testing)|5| ~25,000 | 12 | ~60,000   | 4 | ~40,000| all docker archs x OSs we produce (with exception of windows) | sanity targets are microprofile tcks (which are actually being run nightly), extended are functional suites from applications, special are the functional and system test groups containerized  | 0 |
+| Totals per product |  |  | | | | | | | ~226,300 + 33 benchmarks |
+| Totals for all **65 products** (starting April 2026) |  |  | | | | | | | ~14,709,500 test cases + 2145 benchmarks|
 
 ## Details on Test Sub-groups
 ### openjdk test group
