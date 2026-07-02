@@ -7,7 +7,7 @@ Examples:
 * Test_openjdk8_j9_extended.system_x86-64_mac_xl
 * Test_openjdk11_j9_sanity.functional_x86-64_windows
 * Test_openjdk11_hs_special.external_x86-64_linux
-* Test_openjdk21_hs_sanity.openjdk_x86-64_linux_jitaas
+* Test_openjdk21_j9_sanity.openjdk_s390x_linux_jitaas
 
 Where each part of the name, can vary with the following values:
 
