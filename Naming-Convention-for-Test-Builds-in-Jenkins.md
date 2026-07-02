@@ -17,7 +17,7 @@ Test_`<version>_<impl>_<testLevel>`.`<testGroup>_<arch>_<os>_<heapVariant>`
 * openjdk11
 * openjdk14
 
-`<impl>`
+`<impl>|<distro>` 
 * hs (hotspot)
 * j9 (openj9)
 * corretto (corretto)
