@@ -54,4 +54,12 @@ Test_`<version>_<impl>_<testLevel>`.`<testGroup>_<arch>_<os>_<heapVariant>`
 `<heapVariant>` (optional)
 * xl (for openj9 large heap builds)
 
+`<testFlag>` (optional, takes value of TEST_FLAG and shortens/normalizes if flag name is long)
+* JITAAS
+* AOT
+* FIPS140_2
+* FIPS140_3_OpenJCEPlusFIPS
+* FIPS140_3_OpenJCEPlusFIPS.FIPS140-3
+* FIPS140_3_OpenJCEPlusFIPS.FIPS140-3-Strongly-Enforced
+* OpenJCEPlus
 
