@@ -1,6 +1,7 @@
 We use the following naming convention for test jobs in Jenkins:
 
 **Test_version_impl_testLevel.testGroup_arch_os_heapVariant**
+**Test_version_impl_testLevel.testGroup_arch_os_testFlag**
 
 Examples: 
 * Test_openjdk11_hs_sanity.openjdk_ppc64_aix
