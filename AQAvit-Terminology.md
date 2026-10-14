@@ -4,8 +4,9 @@ In AQAvit, we attempt to treat all types of test targets in the same way, to mak
 
 <img width="949" alt="Screenshot 2024-03-14 at 10 25 01 AM" src="https://github.com/adoptium/aqa-tests/assets/2836948/286dfdfc-39ac-4a4f-a9af-a487ade90836">
 
-- **group** indicates a collection of tests that are related in some way
+- **group** indicates a collection of test targets that are related in some way
   - For example the **openjdk** group is related by where those tests are pulled from, they are the jtreg tests from the upstream OpenJDK project.  
+  - All groups have test targets, but not all test targets can be broken down into a list of individual test cases, for example, system group has test targets that run stress tests suites within a test target, rather than a list of individual test cases, and perf group typically runs a performance benchmark with a pre-chosen configuration within a particular test target.
 - **level** refers to an arbitrarily divided subset of the tests in a group.  The different levels that we divide tests into are sanity, extended, special and dev   
   - **sanity** level is meant to contain short-running tests that test regularly changing code and have shown to be often finding defects.  
   - **extended** level is meant to contain longer tests or tests that exercise code that is not changing as often or do not find defects as often 
